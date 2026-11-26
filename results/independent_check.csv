@@ -1,0 +1,10 @@
+model,measure,model_mean,expert_mean,better,worse,wilcoxon_p
+hybrid,goal improvement %,39.89207514459061,39.19033182540909,12,12,0.15150094032287598
+hybrid,cuisine typicality on held-out half of CulinaryDB,0.9462568999490497,0.9411544977748703,11,0,0.0009765625
+hybrid,cuisine typicality on Ahn et al. corpus,0.9515338786957854,0.9462828457848853,6,5,0.5087890625
+hybrid without cuisine term,goal improvement %,39.904637071388464,39.19033182540909,13,11,0.08937323093414307
+hybrid without cuisine term,cuisine typicality on held-out half of CulinaryDB,0.9452419709723617,0.9411544977748703,6,5,0.1220703125
+hybrid without cuisine term,cuisine typicality on Ahn et al. corpus,0.9524837215557934,0.9462828457848853,9,2,0.03125
+"hybrid, flavor + usage only",goal improvement %,39.90454706980775,39.19033182540909,13,11,0.08937323093414307
+"hybrid, flavor + usage only",cuisine typicality on held-out half of CulinaryDB,0.9456579136882896,0.9411544977748703,8,4,0.0341796875
+"hybrid, flavor + usage only",cuisine typicality on Ahn et al. corpus,0.951540715060377,0.9462828457848853,8,4,0.22607421875

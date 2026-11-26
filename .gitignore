@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.pytest_cache/
+.claude/
+data/external/
+submission/
+submission_build/

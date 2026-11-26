@@ -1,0 +1,165 @@
+name,fdc_id,usda_description,candidates,distance,status,ours_kcal,usda_kcal,ours_protein,usda_protein,ours_carbs,usda_carbs,ours_fat,usda_fat,ours_sat_fat,usda_sat_fat,ours_sugar,usda_sugar,ours_fiber,usda_fiber,ours_sodium,usda_sodium
+butter,173410,"Butter, salted",1,0.01,matches USDA,717.0,717.0,0.9,0.85,0.1,0.06,81.1,81.11,51.4,51.368,0.1,0.06,0.0,0.0,643.0,643.0
+unsalted butter,173430,"Butter, without salt",7,0.18,matches USDA,717.0,717.0,0.9,0.85,0.1,0.06,81.1,81.11,51.4,50.489,0.1,0.06,0.0,0.0,11.0,11.0
+ghee,173412,"Butter oil, anhydrous",1,0.24,matches USDA,900.0,876.0,0.3,0.28,0.0,0.0,99.5,99.48,61.9,61.924,0.0,0.0,0.0,0.0,2.0,2.0
+olive oil,171413,"Oil, olive, salad or cooking",3,0.0,matches USDA,884.0,884.0,0.0,0.0,0.0,0.0,100.0,100.0,13.8,13.808,0.0,0.0,0.0,0.0,2.0,2.0
+vegetable oil,171012,"Oil, soybean, salad or cooking, (partially hydrogenated)",5,0.18,matches USDA,884.0,884.0,0.0,0.0,0.0,0.0,100.0,100.0,14.0,14.9,0.0,0.0,0.0,0.0,0.0,0.0
+canola oil,172336,"Oil, canola",11,0.01,matches USDA,884.0,884.0,0.0,0.0,0.0,0.0,100.0,100.0,7.4,7.365,0.0,0.0,0.0,0.0,0.0,0.0
+coconut oil,171412,"Oil, coconut",4,0.09,matches USDA,892.0,892.0,0.0,0.0,0.0,0.0,100.0,99.06,82.5,82.475,0.0,0.0,0.0,0.0,0.0,0.0
+sesame oil,171016,"Oil, sesame, salad or cooking",1,0.0,matches USDA,884.0,884.0,0.0,0.0,0.0,0.0,100.0,100.0,14.2,14.2,0.0,0.0,0.0,0.0,0.0,0.0
+lard,171401,Lard,5,0.0,matches USDA,902.0,902.0,0.0,0.0,0.0,0.0,100.0,100.0,39.2,39.2,0.0,0.0,0.0,0.0,0.0,0.0
+mayonnaise,171009,"Salad dressing, mayonnaise, regular",2,0.02,matches USDA,680.0,680.0,1.0,0.96,0.6,0.57,75.0,74.85,11.7,11.703,0.6,0.57,0.0,0.0,635.0,635.0
+light mayonnaise,171002,"Salad dressing, KRAFT Mayo Light Mayonnaise",3,0.33,matches USDA,324.0,334.0,0.9,0.6,9.2,8.5,33.4,32.9,5.3,5.0,3.6,4.2,0.0,0.1,690.0,633.0
+caesar dressing,169055,"Salad dressing, caesar dressing, regular",1,0.69,close USDA variant,542.0,542.0,2.2,2.17,3.3,3.3,57.9,57.85,8.8,8.789,2.8,2.81,0.0,0.5,1072.0,1209.0
+light caesar dressing,169877,"Salad dressing, caesar, low calorie",1,1.37,close USDA variant,145.0,110.0,3.0,0.3,13.0,18.6,9.0,4.4,1.5,0.703,6.0,16.32,0.0,0.1,1100.0,1148.0
+ketchup,168556,Catsup,2,0.15,matches USDA,101.0,101.0,1.0,1.04,27.4,27.4,0.1,0.1,0.0,0.014,22.8,21.27,0.3,0.3,907.0,907.0
+mustard,172234,"Mustard, prepared, yellow",1,0.08,matches USDA,60.0,60.0,3.7,3.74,5.8,5.83,3.3,3.34,0.2,0.214,0.9,0.92,4.0,4.0,1120.0,1104.0
+soy sauce,174277,Soy sauce made from soy and wheat (shoyu),2,0.01,matches USDA,53.0,53.0,8.1,8.14,4.9,4.93,0.6,0.57,0.1,0.073,0.4,0.4,0.8,0.8,5493.0,5493.0
+low-sodium soy sauce,172473,"Soy sauce made from soy and wheat (shoyu), low sodium",1,0.13,matches USDA,53.0,57.0,8.1,9.05,4.9,5.59,0.6,0.3,0.1,0.035,0.4,0.5,0.8,0.7,3600.0,3598.0
+worcestershire sauce,171610,"Sauce, worcestershire",1,1.6,close USDA variant,78.0,77.0,0.0,0.0,19.5,19.17,0.0,0.0,0.0,0.0,10.0,10.03,0.0,0.0,980.0,1300.0
+vinegar,172237,"Vinegar, distilled",1,0.1,matches USDA,21.0,18.0,0.0,0.0,0.9,0.04,0.0,0.0,0.0,0.0,0.4,0.04,0.0,0.0,5.0,2.0
+marinara sauce,171192,"Sauce, pasta, spaghetti/marinara, ready-to-serve",7,0.08,matches USDA,50.0,50.0,1.4,1.39,8.0,7.43,1.5,1.61,0.2,0.218,5.4,4.91,1.8,1.8,437.0,437.0
+tomato sauce,170054,"Tomato products, canned, sauce",14,0.01,matches USDA,24.0,24.0,1.2,1.2,5.3,5.31,0.3,0.3,0.0,0.041,3.6,3.56,1.5,1.5,474.0,474.0
+no-salt-added tomato sauce,169074,"Tomato sauce, canned, no salt added",1,0.01,matches USDA,24.0,24.0,1.2,1.2,5.3,5.31,0.3,0.3,0.0,0.041,3.6,3.56,1.5,1.5,11.0,11.0
+whole milk,172217,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",2,0.01,matches USDA,61.0,61.0,3.2,3.15,4.8,4.78,3.3,3.27,1.9,1.865,5.1,5.05,0.0,0.0,43.0,43.0
+2% milk,171267,"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",5,0.01,matches USDA,50.0,50.0,3.3,3.3,4.8,4.8,2.0,1.98,1.3,1.257,5.1,5.06,0.0,0.0,47.0,47.0
+skim milk,171269,"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",8,0.01,matches USDA,34.0,34.0,3.4,3.37,5.0,4.96,0.1,0.08,0.1,0.056,5.1,5.09,0.0,0.0,42.0,42.0
+unsweetened almond milk,173187,"Beverages, chocolate almond milk, unsweetened, shelf-stable, fortified with vitamin D2 and E",2,0.11,matches USDA,15.0,21.0,0.6,0.83,0.6,1.25,1.2,1.46,0.1,0.0,0.0,0.0,0.2,0.4,72.0,75.0
+heavy cream,170859,"Cream, fluid, heavy whipping",1,0.02,matches USDA,340.0,340.0,2.8,2.84,2.7,2.84,36.0,36.08,23.0,23.032,2.9,2.92,0.0,0.0,27.0,27.0
+half and half,171255,"Cream, fluid, half and half",1,0.03,matches USDA,131.0,131.0,3.1,3.13,4.3,4.3,11.5,11.5,7.2,7.032,4.1,4.13,0.0,0.0,61.0,61.0
+evaporated skim milk,170878,"Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D",1,0.01,matches USDA,78.0,78.0,7.6,7.55,11.4,11.35,0.2,0.2,0.1,0.121,11.4,11.35,0.0,0.0,115.0,115.0
+sour cream,171257,"Cream, sour, cultured",3,0.01,matches USDA,198.0,198.0,2.4,2.44,4.6,4.63,19.4,19.35,10.1,10.14,3.4,3.41,0.0,0.0,31.0,31.0
+plain yogurt,171284,"Yogurt, plain, whole milk",2,0.01,matches USDA,61.0,61.0,3.5,3.47,4.7,4.66,3.3,3.25,2.1,2.096,4.7,4.66,0.0,0.0,46.0,46.0
+greek yogurt,170894,"Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",2,0.01,matches USDA,59.0,59.0,10.2,10.19,3.6,3.6,0.4,0.39,0.1,0.117,3.2,3.24,0.0,0.0,36.0,36.0
+cream cheese,173418,"Cheese, cream",4,0.06,matches USDA,350.0,350.0,6.2,6.15,5.5,5.52,34.0,34.44,20.0,20.213,3.8,3.76,0.0,0.0,314.0,314.0
+light cream cheese,169079,"Cheese, cream, low fat",1,1.01,close USDA variant,253.0,208.0,9.2,7.85,3.6,6.73,22.8,16.67,12.8,10.0,3.2,3.3,0.0,0.0,334.0,317.0
+cheddar cheese,170899,"Cheese, cheddar, sharp, sliced",14,0.39,matches USDA,403.0,410.0,24.9,24.25,1.3,2.13,33.1,33.82,21.1,19.368,0.5,0.27,0.0,0.0,621.0,644.0
+reduced-fat cheddar,171292,"Cheese, cheddar, reduced fat (Includes foods for USDA's Food Distribution Program)",2,0.53,close USDA variant,282.0,316.0,27.4,27.35,1.9,2.67,18.0,20.41,11.0,12.602,0.3,0.26,0.0,0.0,640.0,628.0
+mozzarella cheese,170846,"Cheese, mozzarella, whole milk, low moisture",2,0.69,close USDA variant,300.0,318.0,22.2,21.6,2.2,2.47,22.4,24.64,13.2,15.561,1.0,1.01,0.0,0.0,627.0,710.0
+part-skim mozzarella,170847,"Cheese, mozzarella, part skim milk",1,0.01,matches USDA,254.0,254.0,24.3,24.26,2.8,2.77,15.9,15.92,10.1,10.114,1.1,1.13,0.0,0.0,619.0,619.0
+parmesan cheese,170848,"Cheese, parmesan, hard",1,1.8,close USDA variant,392.0,392.0,35.8,35.75,3.2,3.22,25.8,25.0,16.4,14.85,0.8,0.11,0.0,0.0,1529.0,1175.0
+ricotta cheese,170851,"Cheese, ricotta, whole milk",1,0.79,close USDA variant,174.0,150.0,11.3,7.54,3.0,7.27,13.0,10.18,8.3,6.42,0.3,0.27,0.0,0.0,84.0,110.0
+part-skim ricotta,171248,"Cheese, ricotta, part skim milk",1,0.01,matches USDA,138.0,138.0,11.4,11.39,5.1,5.14,7.9,7.91,4.9,4.927,0.3,0.31,0.0,0.0,99.0,99.0
+low-fat cottage cheese,172182,"Cheese, cottage, lowfat, 2% milkfat",1,0.61,close USDA variant,72.0,81.0,12.4,10.45,2.7,4.76,1.0,2.27,0.6,1.235,2.7,4.0,0.0,0.0,406.0,308.0
+feta cheese,173420,"Cheese, feta",1,1.23,close USDA variant,264.0,265.0,14.2,14.21,4.1,3.88,21.3,21.49,14.9,13.3,4.1,0.0,0.0,0.0,917.0,1139.0
+paneer,,,0,,no USDA equivalent,265.0,,18.3,,1.2,,20.8,,13.0,,1.2,,0.0,,18.0,
+low-fat paneer,,,0,,no USDA equivalent,190.0,,22.0,,3.0,,9.5,,6.0,,2.5,,0.0,,30.0,
+sweetened condensed milk,171275,"Milk, canned, condensed, sweetened",1,0.0,matches USDA,321.0,321.0,7.9,7.91,54.4,54.4,8.7,8.7,5.5,5.486,54.4,54.4,0.0,0.0,127.0,127.0
+egg,171287,"Egg, whole, raw, fresh",5,0.01,matches USDA,143.0,143.0,12.6,12.56,0.7,0.72,9.5,9.51,3.1,3.126,0.4,0.37,0.0,0.0,142.0,142.0
+egg white,172183,"Egg, white, raw, fresh",1,0.0,matches USDA,52.0,52.0,10.9,10.9,0.7,0.73,0.2,0.17,0.0,0.0,0.7,0.71,0.0,0.0,166.0,166.0
+egg yolk,172184,"Egg, yolk, raw, fresh",1,0.01,matches USDA,322.0,322.0,15.9,15.86,3.6,3.59,26.5,26.54,9.6,9.551,0.6,0.56,0.0,0.0,48.0,48.0
+granulated sugar,169655,"Sugars, granulated",2,0.0,matches USDA,387.0,387.0,0.0,0.0,100.0,99.98,0.0,0.0,0.0,0.0,99.8,99.8,0.0,0.0,1.0,1.0
+brown sugar,168833,"Sugars, brown",10,0.0,matches USDA,380.0,380.0,0.1,0.12,98.1,98.09,0.0,0.0,0.0,0.0,97.0,97.02,0.0,0.0,28.0,28.0
+powdered sugar,169656,"Sugars, powdered",1,0.0,matches USDA,389.0,389.0,0.0,0.0,99.8,99.77,0.0,0.0,0.0,0.0,97.8,97.81,0.0,0.0,2.0,2.0
+jaggery,,,0,,no USDA equivalent,383.0,,0.4,,98.0,,0.1,,0.0,,85.0,,0.0,,30.0,
+honey,169640,Honey,38,0.0,matches USDA,304.0,304.0,0.3,0.3,82.4,82.4,0.0,0.0,0.0,0.0,82.1,82.12,0.2,0.2,4.0,4.0
+maple syrup,169661,"Syrups, maple",4,0.01,matches USDA,260.0,260.0,0.0,0.04,67.0,67.04,0.1,0.06,0.0,0.007,60.5,60.46,0.0,0.0,12.0,12.0
+erythritol sweetener,,,0,,no USDA equivalent,20.0,,0.0,,100.0,,0.0,,0.0,,0.0,,0.0,,0.0,
+unsweetened applesauce,167772,"Applesauce, canned, unsweetened, with added ascorbic acid",2,0.0,matches USDA,42.0,42.0,0.2,0.17,11.3,11.27,0.1,0.1,0.0,0.008,9.4,9.39,1.1,1.1,2.0,2.0
+banana,173944,"Bananas, raw",2,0.01,matches USDA,89.0,89.0,1.1,1.09,22.8,22.84,0.3,0.33,0.1,0.112,12.2,12.23,2.6,2.6,1.0,1.0
+dates,168191,"Dates, medjool",1,0.01,matches USDA,277.0,277.0,1.8,1.81,75.0,74.97,0.2,0.15,0.0,,66.5,66.47,6.7,6.7,1.0,1.0
+raisins,168165,"Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",2,0.62,close USDA variant,299.0,299.0,3.1,3.3,79.2,79.32,0.5,0.25,0.1,0.094,59.2,65.18,3.7,4.5,11.0,26.0
+semisweet chocolate chips,167976,"Candies, semisweet chocolate",3,0.01,matches USDA,479.0,480.0,4.2,4.2,63.9,63.9,30.0,30.0,17.8,17.75,54.5,54.5,5.9,5.9,11.0,11.0
+dark chocolate,170273,"Chocolate, dark, 70-85% cacao solids",2,0.0,matches USDA,598.0,598.0,7.8,7.79,45.9,45.9,42.6,42.63,24.5,24.489,24.0,23.99,10.9,10.9,20.0,20.0
+milk chocolate,167587,"Candies, milk chocolate",18,0.01,matches USDA,535.0,535.0,7.7,7.65,59.4,59.4,29.7,29.66,18.5,18.509,51.5,51.5,3.4,3.4,79.0,79.0
+cocoa powder,169593,"Cocoa, dry powder, unsweetened",3,0.01,matches USDA,228.0,228.0,19.6,19.6,57.9,57.9,13.7,13.7,8.1,8.07,1.8,1.75,37.0,37.0,21.0,21.0
+all-purpose flour,168894,"Wheat flour, white, all-purpose, enriched, bleached",4,0.01,matches USDA,364.0,364.0,10.3,10.33,76.3,76.31,1.0,0.98,0.2,0.155,0.3,0.27,2.7,2.7,2.0,2.0
+whole wheat flour,168893,"Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",2,0.01,matches USDA,340.0,340.0,13.2,13.21,72.0,71.97,2.5,2.5,0.4,0.43,0.4,0.41,10.7,10.7,2.0,2.0
+oat flour,169741,"Oat flour, partially debranned",1,0.0,matches USDA,404.0,404.0,14.7,14.66,65.7,65.7,9.1,9.12,1.6,1.607,0.8,0.8,6.5,6.5,19.0,19.0
+almond flour,,,0,,no USDA equivalent,590.0,,21.4,,21.4,,50.0,,3.8,,3.6,,10.7,,1.0,
+chickpea flour,174288,Chickpea flour (besan),1,0.01,matches USDA,387.0,387.0,22.4,22.39,57.8,57.82,6.7,6.69,0.7,0.693,10.9,10.85,10.8,10.8,64.0,64.0
+whey protein powder,,,0,,no USDA equivalent,370.0,,80.0,,6.5,,3.3,,1.7,,3.3,,0.0,,200.0,
+cornstarch,169698,Cornstarch,2,0.01,matches USDA,381.0,381.0,0.3,0.26,91.3,91.27,0.1,0.05,0.0,0.009,0.0,0.0,0.9,0.9,9.0,9.0
+rolled oats,173904,"Cereals, oats, regular and quick, not fortified, dry",47,0.01,matches USDA,379.0,379.0,13.2,13.15,67.7,67.7,6.5,6.52,1.1,1.11,1.0,0.99,10.1,10.1,6.0,6.0
+white rice,168877,"Rice, white, long-grain, regular, raw, enriched",1,0.01,matches USDA,365.0,365.0,7.1,7.13,80.0,79.95,0.7,0.66,0.2,0.18,0.1,0.12,1.3,1.3,5.0,5.0
+cooked white rice,168878,"Rice, white, long-grain, regular, enriched, cooked",2,0.01,matches USDA,130.0,130.0,2.7,2.69,28.2,28.17,0.3,0.28,0.1,0.077,0.1,0.05,0.4,0.4,1.0,1.0
+brown rice,169703,"Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",1,0.02,matches USDA,367.0,367.0,7.5,7.54,76.2,76.25,3.2,3.2,0.6,0.591,0.8,0.66,3.6,3.6,4.0,5.0
+cooked brown rice,169704,"Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",1,0.01,matches USDA,123.0,123.0,2.7,2.74,25.6,25.58,1.0,0.97,0.3,0.26,0.2,0.24,1.6,1.6,4.0,4.0
+quinoa,168874,"Quinoa, uncooked",1,0.01,matches USDA,368.0,368.0,14.1,14.12,64.2,64.16,6.1,6.07,0.7,0.706,0.0,,7.0,7.0,5.0,5.0
+cooked quinoa,168917,"Quinoa, cooked",2,0.01,matches USDA,120.0,120.0,4.4,4.4,21.3,21.3,1.9,1.92,0.2,0.231,0.9,0.87,2.8,2.8,7.0,7.0
+pasta,169736,"Pasta, dry, enriched",2,0.01,matches USDA,371.0,371.0,13.0,13.04,74.7,74.67,1.5,1.51,0.3,0.277,2.7,2.67,3.2,3.2,6.0,6.0
+whole wheat pasta,169738,"Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)",1,0.24,matches USDA,348.0,352.0,14.6,13.87,75.0,73.37,1.4,2.93,0.3,0.428,2.7,2.74,9.2,9.2,8.0,6.0
+chickpea pasta,,,0,,no USDA equivalent,339.0,,23.2,,57.1,,6.3,,0.9,,4.0,,14.3,,80.0,
+white bread,174924,"Bread, white, commercially prepared (includes soft bread crumbs)",4,0.13,matches USDA,266.0,266.0,7.6,8.85,49.4,49.42,3.3,3.33,0.7,0.698,5.3,5.67,2.7,2.7,491.0,490.0
+whole wheat bread,172688,"Bread, whole-wheat, commercially prepared",2,0.03,matches USDA,252.0,252.0,12.5,12.45,42.7,42.71,3.5,3.5,0.7,0.722,4.4,4.34,6.0,6.0,450.0,455.0
+hamburger bun,172796,"Rolls, hamburger or hotdog, plain",1,0.21,matches USDA,279.0,279.0,9.5,9.77,49.4,50.12,4.3,3.91,1.0,0.842,5.4,7.28,2.0,1.8,489.0,494.0
+whole wheat bun,,,0,,no USDA equivalent,245.0,,10.9,,41.3,,4.3,,0.9,,6.0,,6.9,,432.0,
+breadcrumbs,174928,"Bread, crumbs, dry, grated, plain",1,0.01,matches USDA,395.0,395.0,13.4,13.35,71.9,71.98,5.3,5.3,1.2,1.203,6.2,6.2,4.5,4.5,732.0,732.0
+croutons,172751,"Croutons, plain",1,0.0,matches USDA,407.0,407.0,11.9,11.9,73.5,73.5,6.6,6.6,1.5,1.51,0.0,,5.1,5.1,698.0,698.0
+flour tortilla,175037,"Tortillas, ready-to-bake or -fry, flour, refrigerated",6,0.24,matches USDA,304.0,306.0,8.2,8.2,49.7,49.38,7.9,7.99,2.0,2.924,2.3,3.71,3.5,3.5,736.0,736.0
+baking powder,172803,"Leavening agents, baking powder, double-acting, sodium aluminum sulfate",2,0.0,matches USDA,53.0,53.0,0.0,0.0,27.7,27.7,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.2,10600.0,10600.0
+baking soda,175040,"Leavening agents, baking soda",1,0.0,matches USDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,27360.0,27360.0
+active dry yeast,175043,"Leavening agents, yeast, baker's, active dry",1,0.0,matches USDA,325.0,325.0,40.4,40.44,41.2,41.22,7.6,7.61,1.0,1.001,0.0,0.0,26.9,26.9,51.0,51.0
+salt,173468,"Salt, table",1,0.0,matches USDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,38758.0,38758.0
+low-sodium salt,,,0,,no USDA equivalent,0.0,,0.0,,0.0,,0.0,,0.0,,0.0,,0.0,,20000.0,
+black pepper,170931,"Spices, pepper, black",1,0.01,matches USDA,251.0,251.0,10.4,10.39,64.0,63.95,3.3,3.26,1.4,1.392,0.6,0.64,25.3,25.3,20.0,20.0
+vanilla extract,173471,Vanilla extract,3,0.01,matches USDA,288.0,288.0,0.1,0.06,12.7,12.65,0.1,0.06,0.0,0.01,12.7,12.65,0.0,0.0,9.0,9.0
+garam masala,,,0,,no USDA equivalent,379.0,,15.0,,50.0,,15.0,,1.5,,2.0,,22.0,,96.0,
+turmeric,172231,"Spices, turmeric, ground",1,0.01,matches USDA,312.0,312.0,9.7,9.68,67.1,67.14,3.3,3.25,1.8,1.838,3.2,3.21,22.7,22.7,27.0,27.0
+red chili powder,170932,"Spices, pepper, red or cayenne",1,0.01,matches USDA,318.0,318.0,12.0,12.01,56.6,56.63,17.3,17.27,3.3,3.26,10.3,10.34,27.2,27.2,30.0,30.0
+cumin,170923,"Spices, cumin seed",1,0.01,matches USDA,375.0,375.0,17.8,17.81,44.2,44.24,22.3,22.27,1.5,1.535,2.3,2.25,10.5,10.5,168.0,168.0
+paprika,171329,"Spices, paprika",1,0.01,matches USDA,282.0,282.0,14.1,14.14,54.0,53.99,12.9,12.89,2.1,2.14,10.3,10.34,34.9,34.9,68.0,68.0
+garlic powder,171325,"Spices, garlic powder",1,0.01,matches USDA,331.0,331.0,16.6,16.55,72.7,72.73,0.7,0.73,0.2,0.249,2.4,2.43,9.0,9.0,60.0,60.0
+dried oregano,171328,"Spices, oregano, dried",1,0.01,matches USDA,265.0,265.0,9.0,9.0,68.9,68.92,4.3,4.28,1.6,1.551,4.1,4.09,42.5,42.5,25.0,25.0
+cinnamon,171320,"Spices, cinnamon, ground",4,0.01,matches USDA,247.0,247.0,4.0,3.99,80.6,80.59,1.2,1.24,0.3,0.345,2.2,2.17,53.1,53.1,10.0,10.0
+cardamom,170919,"Spices, cardamom",1,0.01,matches USDA,311.0,311.0,10.8,10.76,68.5,68.47,6.7,6.7,0.7,0.68,0.0,,28.0,28.0,18.0,18.0
+dried fenugreek leaves,,,0,,no USDA equivalent,323.0,,23.0,,58.0,,6.4,,1.5,,0.0,,24.6,,67.0,
+fresh basil,172232,"Basil, fresh",1,0.01,matches USDA,23.0,23.0,3.2,3.15,2.7,2.65,0.6,0.64,0.0,0.041,0.3,0.3,1.6,1.6,4.0,4.0
+fresh cilantro,169997,"Coriander (cilantro) leaves, raw",1,0.01,matches USDA,23.0,23.0,2.1,2.13,3.7,3.67,0.5,0.52,0.0,0.014,0.9,0.87,2.8,2.8,46.0,46.0
+fresh parsley,170416,"Parsley, fresh",1,0.01,matches USDA,36.0,36.0,3.0,2.97,6.3,6.33,0.8,0.79,0.1,0.132,0.9,0.85,3.3,3.3,56.0,56.0
+garlic,169230,"Garlic, raw",1,0.01,matches USDA,149.0,149.0,6.4,6.36,33.1,33.06,0.5,0.5,0.1,0.089,1.0,1.0,2.1,2.1,17.0,17.0
+onion,170000,"Onions, raw",4,0.01,matches USDA,40.0,40.0,1.1,1.1,9.3,9.34,0.1,0.1,0.0,0.042,4.2,4.24,1.7,1.7,4.0,4.0
+green onion,170005,"Onions, spring or scallions (includes tops and bulb), raw",1,0.01,matches USDA,32.0,32.0,1.8,1.83,7.3,7.34,0.2,0.19,0.0,0.032,2.3,2.33,2.6,2.6,16.0,16.0
+ginger,169231,"Ginger root, raw",1,0.01,matches USDA,80.0,80.0,1.8,1.82,17.8,17.77,0.8,0.75,0.2,0.203,1.7,1.7,2.0,2.0,13.0,13.0
+tomato,170457,"Tomatoes, red, ripe, raw, year round average",1,0.01,matches USDA,18.0,18.0,0.9,0.88,3.9,3.89,0.2,0.2,0.0,0.028,2.6,2.63,1.2,1.2,5.0,5.0
+canned crushed tomatoes,170501,"Tomatoes, crushed, canned",1,0.27,matches USDA,32.0,32.0,1.6,1.64,7.3,7.29,0.3,0.28,0.0,0.04,4.4,4.4,1.9,1.9,132.0,186.0
+tomato paste,170459,"Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",1,0.0,matches USDA,82.0,82.0,4.3,4.32,18.9,18.91,0.5,0.47,0.1,0.1,12.2,12.18,4.1,4.1,59.0,59.0
+bell pepper,170427,"Peppers, sweet, green, raw",1,0.26,matches USDA,31.0,20.0,1.0,0.86,6.0,4.64,0.3,0.17,0.0,0.058,4.2,2.4,2.1,1.7,4.0,3.0
+carrot,170393,"Carrots, raw",2,0.01,matches USDA,41.0,41.0,0.9,0.93,9.6,9.58,0.2,0.24,0.0,0.032,4.7,4.74,2.8,2.8,69.0,69.0
+celery,169988,"Celery, raw",1,0.01,matches USDA,14.0,14.0,0.7,0.69,3.0,2.97,0.2,0.17,0.0,0.042,1.3,1.34,1.6,1.6,80.0,80.0
+spinach,168462,"Spinach, raw",3,0.01,matches USDA,23.0,23.0,2.9,2.86,3.6,3.63,0.4,0.39,0.1,0.063,0.4,0.42,2.2,2.2,79.0,79.0
+romaine lettuce,169247,"Lettuce, cos or romaine, raw",1,0.01,matches USDA,17.0,17.0,1.2,1.23,3.3,3.29,0.3,0.3,0.0,0.039,1.2,1.19,2.1,2.1,8.0,8.0
+broccoli,170379,"Broccoli, raw",6,0.02,matches USDA,34.0,34.0,2.8,2.82,6.6,6.64,0.4,0.37,0.0,0.114,1.7,1.7,2.6,2.6,33.0,33.0
+cauliflower,169986,"Cauliflower, raw",2,0.01,matches USDA,25.0,25.0,1.9,1.92,5.0,4.97,0.3,0.28,0.1,0.13,1.9,1.91,2.0,2.0,30.0,30.0
+green beans,169961,"Beans, snap, green, raw",1,0.01,matches USDA,31.0,31.0,1.8,1.83,7.0,6.97,0.2,0.22,0.0,0.05,3.3,3.26,2.7,2.7,6.0,6.0
+mushrooms,169251,"Mushrooms, white, raw",2,0.01,matches USDA,22.0,22.0,3.1,3.09,3.3,3.26,0.3,0.34,0.0,0.05,2.0,1.98,1.0,1.0,5.0,5.0
+potato,170026,"Potatoes, flesh and skin, raw",4,0.02,matches USDA,77.0,77.0,2.0,2.05,17.5,17.49,0.1,0.09,0.0,0.025,0.8,0.82,2.2,2.1,6.0,6.0
+sweet potato,168482,"Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",2,0.01,matches USDA,86.0,86.0,1.6,1.57,20.1,20.12,0.1,0.05,0.0,0.018,4.2,4.18,3.0,3.0,55.0,55.0
+zucchini,169291,"Squash, summer, zucchini, includes skin, raw",1,0.0,matches USDA,17.0,17.0,1.2,1.21,3.1,3.11,0.3,0.32,0.1,0.084,2.5,2.5,1.0,1.0,8.0,8.0
+cucumber,168409,"Cucumber, with peel, raw",1,0.01,matches USDA,15.0,15.0,0.7,0.65,3.6,3.63,0.1,0.11,0.0,0.037,1.7,1.67,0.5,0.5,2.0,2.0
+peas,170016,"Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",3,0.01,matches USDA,77.0,77.0,5.2,5.22,13.6,13.62,0.4,0.4,0.1,0.066,4.9,5.0,4.5,4.5,108.0,108.0
+corn kernels,168399,"Corn, sweet, yellow, frozen, kernels cut off cob, boiled, drained, without salt",6,0.37,matches USDA,86.0,81.0,3.3,2.55,18.7,19.3,1.4,0.67,0.3,0.103,6.3,3.07,2.0,2.4,15.0,1.0
+avocado,171705,"Avocados, raw, all commercial varieties",1,0.01,matches USDA,160.0,160.0,2.0,2.0,8.5,8.53,14.7,14.66,2.1,2.126,0.7,0.66,6.7,6.7,7.0,7.0
+lemon juice,167747,"Lemon juice, raw",1,0.01,matches USDA,22.0,22.0,0.4,0.35,6.9,6.9,0.2,0.24,0.0,0.04,2.5,2.52,0.3,0.3,1.0,1.0
+apple,171688,"Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",6,0.01,matches USDA,52.0,52.0,0.3,0.26,13.8,13.81,0.2,0.17,0.0,0.028,10.4,10.39,2.4,2.4,1.0,1.0
+blueberries,171711,"Blueberries, raw",2,0.01,matches USDA,57.0,57.0,0.7,0.74,14.5,14.49,0.3,0.33,0.0,0.028,10.0,9.96,2.4,2.4,1.0,1.0
+coconut milk,170173,"Nuts, coconut milk, canned (liquid expressed from grated meat and water)",1,0.86,close USDA variant,230.0,197.0,2.3,2.02,5.5,2.81,23.8,21.33,21.1,18.915,3.3,,2.2,,15.0,13.0
+light coconut milk,,,0,,no USDA equivalent,74.0,,0.7,,2.0,,7.2,,6.4,,1.0,,0.0,,25.0,
+chicken broth,174536,"Soup, chicken broth, ready-to-serve",1,0.22,matches USDA,15.0,6.0,1.6,0.64,1.4,0.44,0.5,0.21,0.1,0.013,0.7,0.43,0.0,0.0,343.0,371.0
+low-sodium chicken broth,172888,"Soup, chicken broth, less/reduced sodium, ready to serve",1,0.81,close USDA variant,15.0,7.0,1.6,1.36,1.4,0.38,0.5,0.0,0.1,0.0,0.7,0.22,0.0,0.0,72.0,231.0
+vegetable broth,171583,"Soup, vegetable broth, ready to serve",1,0.03,matches USDA,6.0,5.0,0.2,0.24,1.0,0.93,0.1,0.07,0.0,0.028,0.4,0.55,0.0,0.0,300.0,296.0
+low-sodium vegetable broth,,,0,,no USDA equivalent,6.0,,0.2,,1.0,,0.1,,0.0,,0.4,,0.0,,60.0,
+water,173647,"Beverages, water, tap, drinking",1,0.0,matches USDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0
+white wine,174837,"Alcoholic beverage, wine, table, white",14,0.01,matches USDA,82.0,82.0,0.1,0.07,2.6,2.6,0.0,0.0,0.0,0.0,1.0,0.96,0.0,0.0,5.0,5.0
+chicken breast,171077,"Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",2,0.01,matches USDA,120.0,120.0,22.5,22.5,0.0,0.0,2.6,2.62,0.6,0.563,0.0,0.0,0.0,0.0,45.0,45.0
+chicken thigh,172385,"Chicken, broilers or fryers, thigh, meat and skin, raw",1,0.07,matches USDA,221.0,221.0,16.5,16.52,0.0,0.25,16.9,16.61,4.8,4.524,0.0,0.0,0.0,0.0,84.0,81.0
+skinless chicken thigh,173627,"Chicken, broilers or fryers, dark meat, thigh, meat only, raw",1,0.02,matches USDA,121.0,121.0,19.7,19.66,0.0,0.0,4.1,4.12,1.0,1.097,0.0,0.0,0.0,0.0,95.0,95.0
+ground beef,174036,"Beef, ground, 80% lean meat / 20% fat, raw",1,0.0,matches USDA,254.0,254.0,17.2,17.17,0.0,0.0,20.0,20.0,7.6,7.581,0.0,0.0,0.0,0.0,66.0,66.0
+lean ground beef,173110,"Beef, ground, 93% lean meat / 7% fat, raw",1,0.28,matches USDA,137.0,152.0,21.4,20.85,0.0,0.0,5.0,7.0,2.3,2.878,0.0,0.0,0.0,0.0,66.0,66.0
+ground turkey,172850,"Turkey, ground, 93% lean, 7% fat, raw",4,0.01,matches USDA,150.0,150.0,18.7,18.73,0.0,0.0,8.3,8.34,2.2,2.17,0.0,0.0,0.0,0.0,69.0,69.0
+bacon,168277,"Pork, cured, bacon, unprepared",1,0.6,close USDA variant,417.0,393.0,12.6,13.66,1.3,0.0,40.0,37.13,13.3,12.615,0.0,0.35,0.0,0.0,833.0,751.0
+turkey bacon,174592,"Bacon, turkey, unprepared",3,1.16,close USDA variant,226.0,226.0,16.0,15.94,2.0,1.89,17.0,16.93,4.6,4.52,1.0,,0.0,,1300.0,1069.0
+italian sausage,171631,"Sausage, Italian, pork, mild, raw",1,1.03,close USDA variant,316.0,290.0,14.3,13.9,0.6,2.97,28.0,24.26,10.0,8.615,0.0,1.19,0.0,0.0,731.0,563.0
+chicken sausage,173880,"Sausage, chicken or turkey, Italian style,  lower sodium",4,1.68,close USDA variant,172.0,183.0,16.5,21.43,2.0,14.25,11.0,4.46,3.0,0.893,1.0,0.81,0.0,0.0,580.0,446.0
+salmon,175167,"Fish, salmon, Atlantic, farmed, raw",1,0.01,matches USDA,208.0,208.0,20.4,20.42,0.0,0.0,13.4,13.42,3.1,3.05,0.0,0.0,0.0,0.0,59.0,59.0
+shrimp,175179,"Crustaceans, shrimp, raw",2,0.0,matches USDA,85.0,85.0,20.1,20.1,0.0,0.0,0.5,0.51,0.1,0.101,0.0,,0.0,,119.0,119.0
+canned tuna,173709,"Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",2,0.68,close USDA variant,116.0,86.0,25.5,19.44,0.0,0.0,0.8,0.96,0.2,0.211,0.0,0.0,0.0,0.0,247.0,247.0
+firm tofu,172475,"Tofu, raw, firm, prepared with calcium sulfate",1,0.06,matches USDA,144.0,144.0,17.3,17.27,2.8,2.78,8.7,8.72,1.3,1.261,0.6,,2.3,2.3,14.0,14.0
+cooked chickpeas,173800,"Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",2,0.36,matches USDA,139.0,139.0,7.0,7.05,22.5,22.53,2.5,2.77,0.3,0.214,0.4,4.01,6.4,6.4,240.0,246.0
+black beans,175238,"Beans, black, mature seeds, canned, low sodium",4,0.5,matches USDA,91.0,91.0,6.0,6.03,16.6,16.55,0.3,0.29,0.1,0.075,0.3,0.23,6.9,6.9,237.0,138.0
+lentils,172420,"Lentils, raw",3,0.01,matches USDA,352.0,352.0,24.6,24.63,63.4,63.35,1.1,1.06,0.2,0.154,2.0,2.03,10.7,10.7,6.0,6.0
+cooked lentils,172421,"Lentils, mature seeds, cooked, boiled, without salt",1,0.01,matches USDA,116.0,116.0,9.0,9.02,20.1,20.13,0.4,0.38,0.1,0.053,1.8,1.8,7.9,7.9,2.0,2.0
+peanut butter,174266,"Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",1,0.49,matches USDA,588.0,598.0,25.0,22.21,20.0,22.31,50.0,51.36,10.3,10.325,9.2,10.49,6.0,5.0,459.0,426.0
+almonds,170567,"Nuts, almonds",12,0.01,matches USDA,579.0,579.0,21.2,21.15,21.6,21.55,49.9,49.93,3.8,3.802,4.4,4.35,12.5,12.5,1.0,1.0
+walnuts,170187,"Nuts, walnuts, english",1,0.01,matches USDA,654.0,654.0,15.2,15.23,13.7,13.71,65.2,65.21,6.1,6.126,2.6,2.61,6.7,6.7,2.0,2.0
+cashews,170162,"Nuts, cashew nuts, raw",1,0.01,matches USDA,553.0,553.0,18.2,18.22,30.2,30.19,43.9,43.85,7.8,7.783,5.9,5.91,3.3,3.3,12.0,12.0

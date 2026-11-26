@@ -1,0 +1,340 @@
+{
+  "recipes": [
+    {
+      "id": "chocolate_chip_cookies",
+      "title": "Classic Chocolate Chip Cookies",
+      "cuisine": "American",
+      "servings": 24,
+      "context": "baking",
+      "ingredients": [
+        "2 1/4 cups all-purpose flour",
+        "1 tsp baking soda",
+        "1 tsp salt",
+        "1 cup butter, softened",
+        "3/4 cup granulated sugar",
+        "3/4 cup packed brown sugar",
+        "1 tsp vanilla extract",
+        "2 large eggs",
+        "2 cups semisweet chocolate chips"
+      ],
+      "instructions": [
+        "Heat the oven to 190 C. Whisk flour, baking soda and salt.",
+        "Cream butter with both sugars until fluffy; beat in vanilla and eggs.",
+        "Stir in the flour mixture, then the chocolate chips.",
+        "Drop rounded tablespoons onto a tray and bake 9-11 minutes."
+      ]
+    },
+    {
+      "id": "fettuccine_alfredo",
+      "title": "Fettuccine Alfredo",
+      "cuisine": "Italian-American",
+      "servings": 4,
+      "context": "cooking",
+      "ingredients": [
+        "12 oz fettuccine",
+        "1/2 cup butter",
+        "2 cups heavy cream",
+        "3 cloves garlic, minced",
+        "1 1/2 cups grated parmesan cheese",
+        "1/2 tsp salt",
+        "1/4 tsp black pepper",
+        "2 tbsp chopped fresh parsley"
+      ],
+      "instructions": [
+        "Cook the fettuccine in salted water until al dente.",
+        "Melt butter, saute garlic, add cream and simmer 5 minutes.",
+        "Whisk in parmesan, season, and toss with the pasta and parsley."
+      ]
+    },
+    {
+      "id": "beef_lasagna",
+      "title": "Beef Lasagna",
+      "cuisine": "Italian-American",
+      "servings": 8,
+      "context": "cooking",
+      "ingredients": [
+        "12 oz lasagna noodles",
+        "1 lb ground beef",
+        "1 onion, diced",
+        "3 cloves garlic, minced",
+        "3 cups marinara sauce",
+        "15 oz ricotta cheese",
+        "1 large egg",
+        "2 cups shredded mozzarella cheese",
+        "3/4 cup grated parmesan cheese",
+        "1 tsp salt",
+        "1 tsp dried oregano"
+      ],
+      "instructions": [
+        "Brown the beef with onion and garlic; stir in the marinara sauce.",
+        "Mix ricotta with egg and half the parmesan.",
+        "Layer noodles, ricotta, meat sauce and mozzarella; repeat and top with parmesan.",
+        "Bake covered at 190 C for 25 minutes, then uncovered for 20 minutes."
+      ]
+    },
+    {
+      "id": "pancakes",
+      "title": "Fluffy Pancakes",
+      "cuisine": "American",
+      "servings": 4,
+      "context": "baking",
+      "ingredients": [
+        "1 1/2 cups all-purpose flour",
+        "3 1/2 tsp baking powder",
+        "1 tbsp granulated sugar",
+        "1/4 tsp salt",
+        "1 1/4 cups whole milk",
+        "1 large egg",
+        "3 tbsp butter, melted",
+        "1/4 cup maple syrup, for serving"
+      ],
+      "instructions": [
+        "Whisk the dry ingredients; whisk milk, egg and melted butter separately.",
+        "Combine just until mixed and rest the batter 5 minutes.",
+        "Cook 1/4-cup portions on a hot griddle until bubbles form, flip, and serve with syrup."
+      ]
+    },
+    {
+      "id": "butter_chicken",
+      "title": "Butter Chicken",
+      "cuisine": "Indian",
+      "servings": 4,
+      "context": "cooking",
+      "ingredients": [
+        "700 g boneless skinless chicken thighs",
+        "1 cup plain yogurt",
+        "2 tsp garam masala",
+        "1 tsp turmeric",
+        "2 tsp kashmiri chili powder",
+        "4 tbsp butter",
+        "2 tbsp vegetable oil",
+        "1 onion, finely chopped",
+        "1 tbsp grated ginger",
+        "4 cloves garlic, minced",
+        "1 1/2 cups tomato puree",
+        "1 cup heavy cream",
+        "1 tsp sugar",
+        "1 1/2 tsp salt",
+        "1/4 cup cashews",
+        "2 tbsp chopped cilantro"
+      ],
+      "instructions": [
+        "Marinate the chicken in yogurt and half the spices for at least 1 hour; grill or sear.",
+        "Cook onion, ginger and garlic in butter and oil; add the remaining spices and tomato puree.",
+        "Blend with soaked cashews, return to the pan with cream, sugar and salt.",
+        "Add the chicken and simmer 10 minutes; garnish with cilantro."
+      ]
+    },
+    {
+      "id": "paneer_butter_masala",
+      "title": "Paneer Butter Masala",
+      "cuisine": "Indian",
+      "servings": 4,
+      "context": "cooking",
+      "ingredients": [
+        "400 g paneer, cubed",
+        "3 tbsp butter",
+        "1 tbsp vegetable oil",
+        "1 onion, chopped",
+        "3 tomatoes, chopped",
+        "1/4 cup cashews",
+        "1 tbsp grated ginger",
+        "3 cloves garlic",
+        "1 tsp kashmiri chili powder",
+        "1 tsp garam masala",
+        "1/2 cup fresh cream",
+        "1 tsp sugar",
+        "1 tsp salt",
+        "1 tsp kasuri methi"
+      ],
+      "instructions": [
+        "Saute onion, tomato, cashews, ginger and garlic in a little butter; cool and blend smooth.",
+        "Melt the rest of the butter with oil, add chili powder and the puree; simmer 10 minutes.",
+        "Add paneer, garam masala, sugar, salt and cream; finish with crushed kasuri methi."
+      ]
+    },
+    {
+      "id": "mac_and_cheese",
+      "title": "Baked Mac and Cheese",
+      "cuisine": "American",
+      "servings": 6,
+      "context": "cooking",
+      "ingredients": [
+        "1 lb elbow macaroni",
+        "4 tbsp butter",
+        "1/4 cup all-purpose flour",
+        "3 cups whole milk",
+        "1/2 cup heavy cream",
+        "4 cups shredded sharp cheddar cheese",
+        "1 tsp salt",
+        "1/2 tsp black pepper",
+        "1/2 cup breadcrumbs"
+      ],
+      "instructions": [
+        "Cook the macaroni until just under al dente.",
+        "Make a roux with butter and flour; whisk in milk and cream and simmer until thick.",
+        "Melt in three quarters of the cheese, season, and fold in the macaroni.",
+        "Top with the remaining cheese and breadcrumbs; bake at 190 C for 20 minutes."
+      ]
+    },
+    {
+      "id": "banana_bread",
+      "title": "Banana Bread",
+      "cuisine": "American",
+      "servings": 10,
+      "context": "baking",
+      "ingredients": [
+        "3 ripe bananas, mashed",
+        "1/3 cup butter, melted",
+        "3/4 cup packed brown sugar",
+        "1 large egg, beaten",
+        "1 tsp vanilla extract",
+        "1 tsp baking soda",
+        "1/4 tsp salt",
+        "1 1/2 cups all-purpose flour",
+        "1/2 cup chopped walnuts"
+      ],
+      "instructions": [
+        "Mix mashed banana with melted butter, sugar, egg and vanilla.",
+        "Stir in baking soda, salt and flour, then the walnuts.",
+        "Bake in a greased loaf tin at 175 C for 55-65 minutes."
+      ]
+    },
+    {
+      "id": "chicken_fried_rice",
+      "title": "Chicken Fried Rice",
+      "cuisine": "Chinese-American",
+      "servings": 4,
+      "context": "cooking",
+      "ingredients": [
+        "4 cups cooked white rice",
+        "2 tbsp vegetable oil",
+        "2 large eggs",
+        "300 g chicken breast, diced",
+        "1 cup frozen peas",
+        "1 carrot, diced",
+        "3 cloves garlic, minced",
+        "1/4 cup soy sauce",
+        "1 tbsp sesame oil",
+        "3 green onions, sliced"
+      ],
+      "instructions": [
+        "Stir-fry the chicken in half the oil until cooked; set aside.",
+        "Scramble the eggs, then add the vegetables and garlic.",
+        "Add the cold rice and remaining oil; fry until hot.",
+        "Toss with soy sauce, sesame oil, chicken and green onions."
+      ]
+    },
+    {
+      "id": "creamy_tomato_soup",
+      "title": "Creamy Tomato Soup",
+      "cuisine": "American",
+      "servings": 4,
+      "context": "cooking",
+      "ingredients": [
+        "2 tbsp butter",
+        "1 onion, chopped",
+        "2 cloves garlic",
+        "1 can (28 oz) crushed tomatoes",
+        "2 cups chicken broth",
+        "1 tbsp sugar",
+        "1 cup heavy cream",
+        "1 tsp salt",
+        "1/4 cup fresh basil"
+      ],
+      "instructions": [
+        "Soften the onion and garlic in butter.",
+        "Add tomatoes, broth and sugar; simmer 20 minutes.",
+        "Blend smooth, stir in the cream and basil and season."
+      ]
+    },
+    {
+      "id": "cheeseburgers",
+      "title": "Classic Cheeseburgers",
+      "cuisine": "American",
+      "servings": 4,
+      "context": "cooking",
+      "ingredients": [
+        "1 lb ground beef",
+        "1/2 tsp salt",
+        "1/2 tsp black pepper",
+        "4 slices cheddar cheese",
+        "4 hamburger buns",
+        "4 leaves lettuce",
+        "1 tomato, sliced",
+        "2 tbsp mayonnaise",
+        "2 tbsp ketchup"
+      ],
+      "instructions": [
+        "Shape the beef into 4 patties and season.",
+        "Grill 3-4 minutes per side, topping with cheese for the last minute.",
+        "Assemble on toasted buns with lettuce, tomato, mayonnaise and ketchup."
+      ]
+    },
+    {
+      "id": "fudgy_brownies",
+      "title": "Fudgy Brownies",
+      "cuisine": "American",
+      "servings": 16,
+      "context": "baking",
+      "ingredients": [
+        "1/2 cup butter, melted",
+        "1 cup granulated sugar",
+        "2 large eggs",
+        "1 tsp vanilla extract",
+        "1/3 cup unsweetened cocoa powder",
+        "1/2 cup all-purpose flour",
+        "1/4 tsp salt",
+        "1/4 tsp baking powder",
+        "1/2 cup semisweet chocolate chips"
+      ],
+      "instructions": [
+        "Whisk the melted butter with sugar, eggs and vanilla.",
+        "Fold in cocoa, flour, salt and baking powder, then the chocolate chips.",
+        "Bake in a lined 20 cm pan at 175 C for 20-25 minutes."
+      ]
+    },
+    {
+      "id": "caesar_salad",
+      "title": "Chicken Caesar Salad",
+      "cuisine": "American",
+      "servings": 4,
+      "context": "cooking",
+      "ingredients": [
+        "1 head romaine lettuce",
+        "400 g chicken breast",
+        "1 tbsp olive oil",
+        "1/2 cup caesar dressing",
+        "1 cup croutons",
+        "1/2 cup grated parmesan cheese",
+        "1/4 tsp black pepper"
+      ],
+      "instructions": [
+        "Season and grill the chicken in olive oil; slice.",
+        "Toss chopped romaine with the dressing.",
+        "Top with chicken, croutons, parmesan and pepper."
+      ]
+    },
+    {
+      "id": "gajar_halwa",
+      "title": "Gajar Halwa",
+      "cuisine": "Indian",
+      "servings": 6,
+      "context": "cooking",
+      "ingredients": [
+        "1 kg carrots, grated",
+        "4 cups whole milk",
+        "3/4 cup sugar",
+        "4 tbsp ghee",
+        "1/4 cup cashews",
+        "2 tbsp raisins",
+        "1/2 tsp cardamom powder"
+      ],
+      "instructions": [
+        "Simmer the grated carrots in milk, stirring, until the milk has evaporated (about 45 minutes).",
+        "Add sugar and ghee and cook until glossy and the halwa leaves the pan sides.",
+        "Stir in the cashews, raisins and cardamom."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+name,role_id,flavor_id,dietrx,ahn,note
+butter,60,60,butter,butter,
+unsalted butter,60,60,butter,butter,
+ghee,87,89,ghee,milk_fat,flavor proxy 89
+olive oil,307,307,sci:Olea europaea,olive_oil,FlavorDB has olive (no separate olive oil entity)
+vegetable oil,2089,380,,vegetable_oil,generic cooking oil; flavor proxy 380
+canola oil,380,380,rapeseed,vegetable_oil,
+coconut oil,982,172,coconut palm,coconut_oil,flavor proxy 172
+sesame oil,299,299,sesame,sesame_oil,
+lard,990,278,,lard,flavor proxy 278
+mayonnaise,2021,2021,,,compound ingredient
+light mayonnaise,2021,2021,,,compound ingredient
+caesar dressing,776,,,,no usable FlavorDB profile
+light caesar dressing,776,,,,no usable FlavorDB profile
+ketchup,880,364,,,flavor proxy 364
+mustard,356,356,black mustard,mustard,
+soy sauce,291,291,soybean,soy_sauce,
+low-sodium soy sauce,291,291,soybean,soy_sauce,
+worcestershire sauce,2031,2031,,,compound ingredient
+vinegar,322,322,,vinegar,
+marinara sauce,988,364,tomato,tomato,flavor proxy 364
+tomato sauce,988,364,tomato,tomato,flavor proxy 364
+no-salt-added tomato sauce,988,364,tomato,tomato,flavor proxy 364
+whole milk,88,88,cow milk,milk,
+2% milk,88,88,cow milk,milk,
+skim milk,88,88,cow milk,milk,milk variant (role = milk); flavor proxy 88
+unsweetened almond milk,88,281,almond,milk,used like milk; tastes of almond
+heavy cream,780,89,cream,cream,flavor proxy 89
+half and half,2017,89,cream,cream,flavor proxy 89
+evaporated skim milk,919,88,cow milk,milk,flavor proxy 88
+sour cream,780,89,cream,cream,flavor proxy 89
+plain yogurt,94,94,yogurt,yogurt,
+greek yogurt,94,94,yogurt,yogurt,
+cream cheese,68,68,cheese,cream_cheese,
+light cream cheese,68,68,cheese,cream_cheese,
+cheddar cheese,65,65,cheese,cheddar_cheese,
+reduced-fat cheddar,65,65,cheese,cheddar_cheese,
+mozzarella cheese,75,75,cheese,mozzarella_cheese,
+part-skim mozzarella,75,75,cheese,mozzarella_cheese,
+parmesan cheese,78,78,cheese,parmesan_cheese,
+ricotta cheese,405,405,cheese,cheese,
+part-skim ricotta,405,405,cheese,cheese,
+low-fat cottage cheese,67,67,cheese,cottage_cheese,
+feta cheese,71,71,cheese,feta_cheese,
+paneer,402,402,cheese,cheese,
+low-fat paneer,402,402,cheese,cheese,
+sweetened condensed milk,960,88,cow milk,milk,flavor proxy 88
+egg,0,0,chicken egg,egg,
+egg white,0,0,chicken egg,egg,
+egg yolk,0,0,chicken egg,egg,
+granulated sugar,781,,sugarcane,,no usable FlavorDB profile
+brown sugar,781,,sugarcane,,no usable FlavorDB profile
+powdered sugar,781,,sugarcane,,no usable FlavorDB profile
+jaggery,781,,sugarcane,,FlavorDB has no jaggery entity; no usable FlavorDB profile
+honey,315,315,,honey,
+maple syrup,803,,sugar maple,maple_syrup,no usable FlavorDB profile
+erythritol sweetener,781,,,,used like sugar; no flavor-compound data
+unsweetened applesauce,163,162,apple,apple,flavor proxy 162
+banana,167,167,banana,banana,
+dates,177,177,date palm,date,
+raisins,212,212,wine grape,raisin,
+semisweet chocolate chips,817,817,cocoa,cocoa,
+dark chocolate,817,817,cocoa,cocoa,
+milk chocolate,817,817,cocoa,cocoa,
+cocoa powder,815,815,cocoa,cocoa,
+all-purpose flour,920,452,wheat,wheat,
+whole wheat flour,920,452,wheat,whole_grain_wheat_flour,
+oat flour,920,54,oat,oat,used like flour; tastes of oats
+almond flour,920,281,almond,almond,used like flour; tastes of almond
+chickpea flour,417,417,chickpea,chickpea,
+whey protein powder,788,88,,,flavor proxy 88
+cornstarch,56,56,maize,starch,
+rolled oats,54,54,oat,oat,
+white rice,55,55,rice,rice,
+cooked white rice,55,55,rice,rice,
+brown rice,985,55,rice,brown_rice,flavor proxy 55
+cooked brown rice,985,55,rice,brown_rice,flavor proxy 55
+quinoa,616,616,quinoa,,
+cooked quinoa,616,616,quinoa,,
+pasta,484,452,wheat,macaroni,flavor proxy 452 (wheat): FlavorDB's Pasta profile duplicates Chickpea
+whole wheat pasta,484,452,wheat,macaroni,flavor proxy 452 (wheat): FlavorDB's Pasta profile duplicates Chickpea
+chickpea pasta,484,417,chickpea,macaroni,used like pasta; tastes of chickpea
+white bread,5,5,wheat,white_bread,
+whole wheat bread,6,6,wheat,wheat_bread,
+hamburger bun,2,2,wheat,bread,
+whole wheat bun,6,6,wheat,wheat_bread,
+breadcrumbs,2,2,wheat,bread,
+croutons,2,2,wheat,bread,
+flour tortilla,835,452,wheat,,flavor proxy 452
+baking powder,996,,,,no usable FlavorDB profile
+baking soda,791,,,,no usable FlavorDB profile
+active dry yeast,993,,,yeast,no usable FlavorDB profile
+salt,778,,,,no usable FlavorDB profile
+low-sodium salt,778,,,,no usable FlavorDB profile
+black pepper,339,339,sci:Piper nigrum,black_pepper,
+vanilla extract,245,245,cultivated vanilla,vanilla,
+garam masala,2000,2000,,,compound ingredient
+turmeric,341,341,turmeric,turmeric,
+red chili powder,992,362,sci:Capsicum annuum,cayenne,flavor proxy 362
+cumin,332,332,cumin,cumin,
+paprika,362,362,sci:Capsicum annuum,,
+garlic powder,259,259,garlic,garlic,
+dried oregano,337,337,oregano,oregano,
+cinnamon,330,330,cinnamon,cinnamon,
+cardamom,327,327,cardamom,cardamom,
+dried fenugreek leaves,258,258,fenugreek,fenugreek,
+fresh basil,250,250,basil,basil,
+fresh cilantro,254,254,coriander,cilantro,
+fresh parsley,338,338,parsley,parsley,
+garlic,259,259,garlic,garlic,
+onion,348,348,onion,onion,
+green onion,472,472,welsh onion,scallion,
+ginger,333,333,ginger,ginger,
+tomato,364,364,tomato,tomato,
+canned crushed tomatoes,364,364,tomato,tomato,
+tomato paste,987,364,tomato,tomato,flavor proxy 364
+bell pepper,362,362,sci:Capsicum annuum,bell_pepper,
+carrot,368,368,carrot,carrot,
+celery,329,329,celery,celery,
+spinach,396,396,spinach,,
+romaine lettuce,346,346,cultivated lettuce,lettuce,
+broccoli,351,351,broccoli,broccoli,
+cauliflower,354,354,cauliflower,cauliflower,
+green beans,342,342,sci:Phaseolus vulgaris,bean,
+mushrooms,246,246,button mushroom,mushroom,
+potato,373,373,potato,potato,
+sweet potato,370,370,sweet potato,sweet_potato,
+zucchini,969,969,zucchini,zucchini,
+cucumber,366,366,cucumber,cucumber,
+peas,288,288,pea,pea,
+corn kernels,59,59,maize,corn,
+avocado,165,165,avocado,avocado,
+lemon juice,984,240,lemon,lemon_juice,flavor proxy 240
+apple,162,162,apple,apple,
+blueberries,223,223,highbush blueberry,blueberry,
+coconut milk,981,172,coconut palm,coconut,flavor proxy 172
+light coconut milk,981,172,coconut palm,coconut,flavor proxy 172
+chicken broth,786,272,chicken meat,chicken_broth,flavor proxy 272
+low-sodium chicken broth,786,272,chicken meat,chicken_broth,flavor proxy 272
+vegetable broth,2027,2027,,,compound ingredient
+low-sodium vegetable broth,2027,2027,,,compound ingredient
+water,794,,,,no usable FlavorDB profile
+white wine,45,45,wine,white_wine,
+chicken breast,272,272,chicken meat,chicken,
+chicken thigh,272,272,chicken meat,chicken,
+skinless chicken thigh,272,272,chicken meat,chicken,
+ground beef,270,270,cow meat,beef,
+lean ground beef,270,270,cow meat,beef,
+ground turkey,280,280,turkey meat,turkey,
+bacon,278,278,pork,bacon,
+turkey bacon,278,280,turkey meat,bacon,used like bacon; tastes of turkey
+italian sausage,782,278,pork,pork_sausage,flavor proxy 278
+chicken sausage,782,272,chicken meat,pork_sausage,used like sausage; tastes of chicken
+salmon,156,152,atlantic salmon,salmon,flavor proxy 152
+shrimp,145,145,white shrimp,shrimp,
+canned tuna,755,151,yellowfin tuna,tuna,flavor proxy 151
+firm tofu,823,289,soybean,soybean,flavor proxy 289
+cooked chickpeas,417,417,chickpea,chickpea,
+black beans,284,284,sci:Phaseolus vulgaris,black_bean,
+lentils,429,429,lentil,lentil,
+cooked lentils,429,429,lentil,lentil,
+peanut butter,318,287,peanut,peanut_butter,flavor proxy 287
+almonds,281,281,almond,almond,
+walnuts,297,297,english walnut,walnut,
+cashews,411,411,cashew,cashew,

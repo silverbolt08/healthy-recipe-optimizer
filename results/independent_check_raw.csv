@@ -1,0 +1,393 @@
+recipe,goal,model,goal_improvement_pct,held-out half of CulinaryDB,Ahn et al. corpus
+chocolate_chip_cookies,low_calorie,expert,41.38721246994893,0.8822078023002798,0.8426254838555521
+chocolate_chip_cookies,low_calorie,hybrid,41.38721246994893,0.8822078023002798,0.8426254838555521
+chocolate_chip_cookies,low_calorie,hybrid without cuisine term,41.38721246994893,0.8822078023002798,0.8426254838555521
+chocolate_chip_cookies,low_calorie,"hybrid, flavor + usage only",41.38721246994893,0.8822078023002798,0.8426254838555521
+chocolate_chip_cookies,low_fat,expert,41.136563578960974,0.9102079231858531,0.9289571476359632
+chocolate_chip_cookies,low_fat,hybrid,41.067074331415796,0.9189721272407005,0.9148027371261995
+chocolate_chip_cookies,low_fat,hybrid without cuisine term,41.136563578960974,0.9102079231858531,0.9289571476359632
+chocolate_chip_cookies,low_fat,"hybrid, flavor + usage only",41.136563578960974,0.9102079231858531,0.9289571476359632
+chocolate_chip_cookies,low_sat_fat,expert,41.54405948425881,0.9102079231858531,0.9289571476359632
+chocolate_chip_cookies,low_sat_fat,hybrid,41.481611004254816,0.9189721272407005,0.9148027371261995
+chocolate_chip_cookies,low_sat_fat,hybrid without cuisine term,41.54405948425881,0.9102079231858531,0.9289571476359632
+chocolate_chip_cookies,low_sat_fat,"hybrid, flavor + usage only",41.54405948425881,0.9102079231858531,0.9289571476359632
+chocolate_chip_cookies,low_sugar,expert,83.30858321856341,0.893359496425241,0.9369806351583115
+chocolate_chip_cookies,low_sugar,hybrid,83.30858321856341,0.893359496425241,0.9369806351583115
+chocolate_chip_cookies,low_sugar,hybrid without cuisine term,83.30858321856341,0.893359496425241,0.9369806351583115
+chocolate_chip_cookies,low_sugar,"hybrid, flavor + usage only",83.30858321856341,0.893359496425241,0.9369806351583115
+chocolate_chip_cookies,low_sodium,expert,46.378985507246384,1.0,1.0
+chocolate_chip_cookies,low_sodium,hybrid,47.215942028985516,1.0,1.0
+chocolate_chip_cookies,low_sodium,hybrid without cuisine term,47.215942028985516,1.0,1.0
+chocolate_chip_cookies,low_sodium,"hybrid, flavor + usage only",47.215942028985516,1.0,1.0
+chocolate_chip_cookies,high_protein,expert,37.32071081091653,0.7841847131558044,0.8426254838555521
+chocolate_chip_cookies,high_protein,hybrid,37.32071081091653,0.7841847131558044,0.8426254838555521
+chocolate_chip_cookies,high_protein,hybrid without cuisine term,37.32071081091653,0.7841847131558044,0.8426254838555521
+chocolate_chip_cookies,high_protein,"hybrid, flavor + usage only",37.32071081091653,0.7841847131558044,0.8426254838555521
+chocolate_chip_cookies,balanced,expert,35.65201971858571,0.8822078023002798,0.8426254838555521
+chocolate_chip_cookies,balanced,hybrid,35.50423483653432,0.8848597295617034,0.8450812664935672
+chocolate_chip_cookies,balanced,hybrid without cuisine term,35.54158572339465,0.875,0.8615947454216246
+chocolate_chip_cookies,balanced,"hybrid, flavor + usage only",35.54158572339465,0.875,0.8615947454216246
+fettuccine_alfredo,low_calorie,expert,23.516076478808568,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,low_calorie,hybrid,23.516076478808568,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,low_calorie,hybrid without cuisine term,23.516076478808568,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,low_calorie,"hybrid, flavor + usage only",23.516076478808568,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,low_fat,expert,29.62290038952927,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,low_fat,hybrid,29.62290038952927,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,low_fat,hybrid without cuisine term,29.62290038952927,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,low_fat,"hybrid, flavor + usage only",29.62290038952927,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,low_sat_fat,expert,49.42616728523886,0.9168631413495004,1.0
+fettuccine_alfredo,low_sat_fat,hybrid,49.42616728523886,0.9168631413495004,1.0
+fettuccine_alfredo,low_sat_fat,hybrid without cuisine term,49.42616728523886,0.9168631413495004,1.0
+fettuccine_alfredo,low_sat_fat,"hybrid, flavor + usage only",49.42616728523886,0.9168631413495004,1.0
+fettuccine_alfredo,low_sugar,expert,24.719547781495844,1.0,1.0
+fettuccine_alfredo,low_sugar,hybrid,24.719547781495844,1.0,1.0
+fettuccine_alfredo,low_sugar,hybrid without cuisine term,24.719547781495844,1.0,1.0
+fettuccine_alfredo,low_sugar,"hybrid, flavor + usage only",24.719547781495844,1.0,1.0
+fettuccine_alfredo,low_sodium,expert,43.126974100659396,1.0,1.0
+fettuccine_alfredo,low_sodium,hybrid,43.126974100659396,1.0,1.0
+fettuccine_alfredo,low_sodium,hybrid without cuisine term,43.126974100659396,1.0,1.0
+fettuccine_alfredo,low_sodium,"hybrid, flavor + usage only",43.126974100659396,1.0,1.0
+fettuccine_alfredo,high_protein,expert,7.8604531343551,0.8844307847760189,1.0101548269581058
+fettuccine_alfredo,high_protein,hybrid,25.33499281208016,1.0,1.0
+fettuccine_alfredo,high_protein,hybrid without cuisine term,25.33499281208016,1.0,1.0
+fettuccine_alfredo,high_protein,"hybrid, flavor + usage only",25.33499281208016,1.0,1.0
+fettuccine_alfredo,balanced,expert,35.436814270566074,0.9168631413495004,1.0
+fettuccine_alfredo,balanced,hybrid,44.2066832055449,0.9168631413495004,1.0
+fettuccine_alfredo,balanced,hybrid without cuisine term,44.2066832055449,0.9168631413495004,1.0
+fettuccine_alfredo,balanced,"hybrid, flavor + usage only",44.2066832055449,0.9168631413495004,1.0
+beef_lasagna,low_calorie,expert,25.91815261718611,1.0,1.0
+beef_lasagna,low_calorie,hybrid,25.229716233079014,1.0,1.0
+beef_lasagna,low_calorie,hybrid without cuisine term,25.229716233079014,1.0,1.0
+beef_lasagna,low_calorie,"hybrid, flavor + usage only",25.229716233079014,1.0,1.0
+beef_lasagna,low_fat,expert,47.018350461182045,1.0,1.0
+beef_lasagna,low_fat,hybrid,47.018350461182045,1.0,1.0
+beef_lasagna,low_fat,hybrid without cuisine term,47.018350461182045,1.0,1.0
+beef_lasagna,low_fat,"hybrid, flavor + usage only",47.018350461182045,1.0,1.0
+beef_lasagna,low_sat_fat,expert,44.531601908498466,1.0,1.0
+beef_lasagna,low_sat_fat,hybrid,44.531601908498466,1.0,1.0
+beef_lasagna,low_sat_fat,hybrid without cuisine term,44.531601908498466,1.0,1.0
+beef_lasagna,low_sat_fat,"hybrid, flavor + usage only",44.531601908498466,1.0,1.0
+beef_lasagna,low_sugar,expert,22.60654068295953,1.0,1.0
+beef_lasagna,low_sugar,hybrid,22.60654068295953,1.0,1.0
+beef_lasagna,low_sugar,hybrid without cuisine term,22.60654068295953,1.0,1.0
+beef_lasagna,low_sugar,"hybrid, flavor + usage only",22.60654068295953,1.0,1.0
+beef_lasagna,low_sodium,expert,32.61706629624182,1.0,1.0
+beef_lasagna,low_sodium,hybrid,32.61706629624182,1.0,1.0
+beef_lasagna,low_sodium,hybrid without cuisine term,32.61706629624182,1.0,1.0
+beef_lasagna,low_sodium,"hybrid, flavor + usage only",32.61706629624182,1.0,1.0
+beef_lasagna,high_protein,expert,12.66072877672304,1.0,1.0
+beef_lasagna,high_protein,hybrid,21.5921838911461,1.0,1.0
+beef_lasagna,high_protein,hybrid without cuisine term,21.5921838911461,1.0,1.0
+beef_lasagna,high_protein,"hybrid, flavor + usage only",21.5921838911461,1.0,1.0
+beef_lasagna,balanced,expert,23.747453581191678,1.0,1.0
+beef_lasagna,balanced,hybrid,27.077322064487266,1.0,1.0
+beef_lasagna,balanced,hybrid without cuisine term,27.077322064487266,1.0,1.0
+beef_lasagna,balanced,"hybrid, flavor + usage only",27.077322064487266,1.0,1.0
+pancakes,low_calorie,expert,25.85978920558797,0.7582451773490977,0.7294712341875285
+pancakes,low_calorie,hybrid,25.85978920558797,0.7582451773490977,0.7294712341875285
+pancakes,low_calorie,hybrid without cuisine term,25.85978920558797,0.7582451773490977,0.7294712341875285
+pancakes,low_calorie,"hybrid, flavor + usage only",25.85978920558797,0.7582451773490977,0.7294712341875285
+pancakes,low_fat,expert,53.49554222849942,0.8571428571428571,0.8620382804536703
+pancakes,low_fat,hybrid,53.49554222849942,0.8571428571428571,0.8620382804536703
+pancakes,low_fat,hybrid without cuisine term,53.49554222849942,0.8571428571428571,0.8620382804536703
+pancakes,low_fat,"hybrid, flavor + usage only",53.49554222849942,0.8571428571428571,0.8620382804536703
+pancakes,low_sat_fat,expert,55.5030682878827,0.8571428571428571,0.8620382804536703
+pancakes,low_sat_fat,hybrid,55.5030682878827,0.8571428571428571,0.8620382804536703
+pancakes,low_sat_fat,hybrid without cuisine term,55.5030682878827,0.8571428571428571,0.8620382804536703
+pancakes,low_sat_fat,"hybrid, flavor + usage only",55.5030682878827,0.8571428571428571,0.8620382804536703
+pancakes,low_sugar,expert,57.208573289497664,1.0,1.0
+pancakes,low_sugar,hybrid,57.208573289497664,1.0,1.0
+pancakes,low_sugar,hybrid without cuisine term,57.208573289497664,1.0,1.0
+pancakes,low_sugar,"hybrid, flavor + usage only",57.208573289497664,1.0,1.0
+pancakes,low_sodium,expert,19.806794398244676,1.0,1.0
+pancakes,low_sodium,hybrid,19.806794398244676,1.0,1.0
+pancakes,low_sodium,hybrid without cuisine term,19.806794398244676,1.0,1.0
+pancakes,low_sodium,"hybrid, flavor + usage only",19.806794398244676,1.0,1.0
+pancakes,high_protein,expert,13.014976911784917,0.7582451773490977,0.7294712341875285
+pancakes,high_protein,hybrid,16.26200299337669,0.7582451773490977,0.7364283749644631
+pancakes,high_protein,hybrid without cuisine term,16.26200299337669,0.7582451773490977,0.7364283749644631
+pancakes,high_protein,"hybrid, flavor + usage only",16.26200299337669,0.7582451773490977,0.7364283749644631
+pancakes,balanced,expert,33.759986508624856,0.7582451773490977,0.7294712341875285
+pancakes,balanced,hybrid,33.759986508624856,0.7582451773490977,0.7294712341875285
+pancakes,balanced,hybrid without cuisine term,33.759986508624856,0.7582451773490977,0.7294712341875285
+pancakes,balanced,"hybrid, flavor + usage only",33.759986508624856,0.7582451773490977,0.7294712341875285
+butter_chicken,low_calorie,expert,34.10212790721915,1.0036503362151779,1.0340344168260038
+butter_chicken,low_calorie,hybrid,34.10212790721915,1.0036503362151779,1.0340344168260038
+butter_chicken,low_calorie,hybrid without cuisine term,34.10212790721915,1.0036503362151779,1.0340344168260038
+butter_chicken,low_calorie,"hybrid, flavor + usage only",33.95307538096992,1.0172910662824206,1.0007648183556404
+butter_chicken,low_fat,expert,58.37419176427444,1.0036503362151779,1.0340344168260038
+butter_chicken,low_fat,hybrid,58.37419176427444,1.0036503362151779,1.0340344168260038
+butter_chicken,low_fat,hybrid without cuisine term,58.37419176427444,1.0036503362151779,1.0340344168260038
+butter_chicken,low_fat,"hybrid, flavor + usage only",58.37419176427444,1.0036503362151779,1.0340344168260038
+butter_chicken,low_sat_fat,expert,66.62228318364546,0.9604226705091259,1.0340344168260038
+butter_chicken,low_sat_fat,hybrid,66.62228318364546,0.9604226705091259,1.0340344168260038
+butter_chicken,low_sat_fat,hybrid without cuisine term,66.62228318364546,0.9604226705091259,1.0340344168260038
+butter_chicken,low_sat_fat,"hybrid, flavor + usage only",66.62228318364546,0.9604226705091259,1.0340344168260038
+butter_chicken,low_sugar,expert,26.71025546791125,1.0,1.0
+butter_chicken,low_sugar,hybrid,26.71025546791125,1.0,1.0
+butter_chicken,low_sugar,hybrid without cuisine term,26.71025546791125,1.0,1.0
+butter_chicken,low_sugar,"hybrid, flavor + usage only",26.71025546791125,1.0,1.0
+butter_chicken,low_sodium,expert,41.588833120329284,1.0,1.0
+butter_chicken,low_sodium,hybrid,47.71083107529782,1.0,1.0
+butter_chicken,low_sodium,hybrid without cuisine term,47.71083107529782,1.0,1.0
+butter_chicken,low_sodium,"hybrid, flavor + usage only",47.71083107529782,1.0,1.0
+butter_chicken,high_protein,expert,22.567825111616173,1.0036503362151779,1.0340344168260038
+butter_chicken,high_protein,hybrid,31.24040782124382,1.0036503362151779,1.0340344168260038
+butter_chicken,high_protein,hybrid without cuisine term,31.24040782124382,1.0036503362151779,1.0340344168260038
+butter_chicken,high_protein,"hybrid, flavor + usage only",31.24040782124382,1.0036503362151779,1.0340344168260038
+butter_chicken,balanced,expert,33.29469352484865,1.0036503362151779,1.0340344168260038
+butter_chicken,balanced,hybrid,33.29469352484865,1.0036503362151779,1.0340344168260038
+butter_chicken,balanced,hybrid without cuisine term,33.29469352484865,1.0036503362151779,1.0340344168260038
+butter_chicken,balanced,"hybrid, flavor + usage only",33.29469352484865,1.0036503362151779,1.0340344168260038
+paneer_butter_masala,low_calorie,expert,34.294700267025476,1.0050531914893617,1.044168734491315
+paneer_butter_masala,low_calorie,hybrid,33.13409254806853,1.0050531914893617,1.044168734491315
+paneer_butter_masala,low_calorie,hybrid without cuisine term,33.13409254806853,1.0050531914893617,1.044168734491315
+paneer_butter_masala,low_calorie,"hybrid, flavor + usage only",33.03834835690748,1.0239361702127658,1.0009925558312656
+paneer_butter_masala,low_fat,expert,52.474008881230674,0.9710486322188449,1.044168734491315
+paneer_butter_masala,low_fat,hybrid,52.474008881230674,0.9710486322188449,1.044168734491315
+paneer_butter_masala,low_fat,hybrid without cuisine term,52.474008881230674,0.9710486322188449,1.044168734491315
+paneer_butter_masala,low_fat,"hybrid, flavor + usage only",52.474008881230674,0.9710486322188449,1.044168734491315
+paneer_butter_masala,low_sat_fat,expert,57.30769003881594,0.9710486322188449,1.044168734491315
+paneer_butter_masala,low_sat_fat,hybrid,57.30769003881594,0.9710486322188449,1.044168734491315
+paneer_butter_masala,low_sat_fat,hybrid without cuisine term,57.30769003881594,0.9710486322188449,1.044168734491315
+paneer_butter_masala,low_sat_fat,"hybrid, flavor + usage only",57.30769003881594,0.9710486322188449,1.044168734491315
+paneer_butter_masala,low_sugar,expert,26.076253102287616,1.0,1.0
+paneer_butter_masala,low_sugar,hybrid,26.076253102287616,1.0,1.0
+paneer_butter_masala,low_sugar,hybrid without cuisine term,26.076253102287616,1.0,1.0
+paneer_butter_masala,low_sugar,"hybrid, flavor + usage only",26.076253102287616,1.0,1.0
+paneer_butter_masala,low_sodium,expert,52.92412604755376,1.0,1.0
+paneer_butter_masala,low_sodium,hybrid,52.92412604755376,1.0,1.0
+paneer_butter_masala,low_sodium,hybrid without cuisine term,52.92412604755376,1.0,1.0
+paneer_butter_masala,low_sodium,"hybrid, flavor + usage only",52.92412604755376,1.0,1.0
+paneer_butter_masala,high_protein,expert,27.77355586576366,0.9710486322188449,1.044168734491315
+paneer_butter_masala,high_protein,hybrid,27.84181172853776,1.0050531914893617,1.044168734491315
+paneer_butter_masala,high_protein,hybrid without cuisine term,27.84181172853776,1.0050531914893617,1.044168734491315
+paneer_butter_masala,high_protein,"hybrid, flavor + usage only",27.84181172853776,1.0050531914893617,1.044168734491315
+paneer_butter_masala,balanced,expert,29.998445374057894,1.0050531914893617,1.044168734491315
+paneer_butter_masala,balanced,hybrid,29.487407713468865,1.0050531914893617,1.044168734491315
+paneer_butter_masala,balanced,hybrid without cuisine term,29.487407713468865,1.0050531914893617,1.044168734491315
+paneer_butter_masala,balanced,"hybrid, flavor + usage only",29.487407713468865,1.0050531914893617,1.044168734491315
+mac_and_cheese,low_calorie,expert,32.1752418813646,0.8688541886473939,0.8887723608905402
+mac_and_cheese,low_calorie,hybrid,32.13311995375031,0.9586410635155096,1.0430287957330777
+mac_and_cheese,low_calorie,hybrid without cuisine term,32.13311995375031,0.9586410635155096,1.0430287957330777
+mac_and_cheese,low_calorie,"hybrid, flavor + usage only",32.13311995375031,0.9586410635155096,1.0430287957330777
+mac_and_cheese,low_fat,expert,58.30179940263602,0.8688541886473939,0.8887723608905402
+mac_and_cheese,low_fat,hybrid,58.30179940263602,0.8688541886473939,0.8887723608905402
+mac_and_cheese,low_fat,hybrid without cuisine term,58.30179940263602,0.8688541886473939,0.8887723608905402
+mac_and_cheese,low_fat,"hybrid, flavor + usage only",58.30179940263602,0.8688541886473939,0.8887723608905402
+mac_and_cheese,low_sat_fat,expert,65.30585586124369,0.7540620384047266,0.7159530159110659
+mac_and_cheese,low_sat_fat,hybrid,65.30585586124369,0.7540620384047266,0.7159530159110659
+mac_and_cheese,low_sat_fat,hybrid without cuisine term,65.30585586124369,0.7540620384047266,0.7159530159110659
+mac_and_cheese,low_sat_fat,"hybrid, flavor + usage only",65.30585586124369,0.7540620384047266,0.7159530159110659
+mac_and_cheese,low_sugar,expert,76.64233235239217,0.9619117957374974,0.9671141341803255
+mac_and_cheese,low_sugar,hybrid,76.64233235239217,0.9619117957374974,0.9671141341803255
+mac_and_cheese,low_sugar,hybrid without cuisine term,76.64233235239217,0.9619117957374974,0.9671141341803255
+mac_and_cheese,low_sugar,"hybrid, flavor + usage only",76.64233235239217,0.9619117957374974,0.9671141341803255
+mac_and_cheese,low_sodium,expert,41.73852718885891,0.9619117957374974,0.9671141341803255
+mac_and_cheese,low_sodium,hybrid,41.73852718885891,0.9619117957374974,0.9671141341803255
+mac_and_cheese,low_sodium,hybrid without cuisine term,41.73852718885891,0.9619117957374974,0.9671141341803255
+mac_and_cheese,low_sodium,"hybrid, flavor + usage only",41.73852718885891,0.9619117957374974,0.9671141341803255
+mac_and_cheese,high_protein,expert,15.826235695402513,0.8688541886473939,0.8887723608905402
+mac_and_cheese,high_protein,hybrid,30.89303585435136,0.8688541886473939,0.8887723608905402
+mac_and_cheese,high_protein,hybrid without cuisine term,30.89303585435136,0.8688541886473939,0.8887723608905402
+mac_and_cheese,high_protein,"hybrid, flavor + usage only",30.89303585435136,0.8688541886473939,0.8887723608905402
+mac_and_cheese,balanced,expert,43.631963637405356,0.8852078497573327,0.8271806550205256
+mac_and_cheese,balanced,hybrid,51.723686560151094,0.8852078497573327,0.8271806550205256
+mac_and_cheese,balanced,hybrid without cuisine term,51.723686560151094,0.8852078497573327,0.8271806550205256
+mac_and_cheese,balanced,"hybrid, flavor + usage only",51.723686560151094,0.8852078497573327,0.8271806550205256
+banana_bread,low_calorie,expert,41.511211267463025,0.7862614621206924,0.8668566247895351
+banana_bread,low_calorie,hybrid,41.511211267463025,0.7862614621206924,0.8668566247895351
+banana_bread,low_calorie,hybrid without cuisine term,41.511211267463025,0.7862614621206924,0.8668566247895351
+banana_bread,low_calorie,"hybrid, flavor + usage only",41.511211267463025,0.7862614621206924,0.8668566247895351
+banana_bread,low_fat,expert,46.69818015275143,0.875,0.8866865875996818
+banana_bread,low_fat,hybrid,46.69818015275143,0.875,0.8866865875996818
+banana_bread,low_fat,hybrid without cuisine term,46.69818015275143,0.875,0.8866865875996818
+banana_bread,low_fat,"hybrid, flavor + usage only",46.69818015275143,0.875,0.8866865875996818
+banana_bread,low_sat_fat,expert,47.4530716246773,0.875,0.8866865875996818
+banana_bread,low_sat_fat,hybrid,47.4530716246773,0.875,0.8866865875996818
+banana_bread,low_sat_fat,hybrid without cuisine term,47.4530716246773,0.875,0.8866865875996818
+banana_bread,low_sat_fat,"hybrid, flavor + usage only",47.4530716246773,0.875,0.8866865875996818
+banana_bread,low_sugar,expert,77.63858402357535,1.0,1.0
+banana_bread,low_sugar,hybrid,77.63858402357535,1.0,1.0
+banana_bread,low_sugar,hybrid without cuisine term,77.63858402357535,1.0,1.0
+banana_bread,low_sugar,"hybrid, flavor + usage only",77.63858402357535,1.0,1.0
+banana_bread,low_sodium,expert,32.84010123665766,1.0,1.0
+banana_bread,low_sodium,hybrid,32.84010123665766,1.0,1.0
+banana_bread,low_sodium,hybrid without cuisine term,32.84010123665766,1.0,1.0
+banana_bread,low_sodium,"hybrid, flavor + usage only",32.84010123665766,1.0,1.0
+banana_bread,high_protein,expert,44.84774904328324,0.7862614621206924,0.8668566247895351
+banana_bread,high_protein,hybrid,44.84774904328324,0.7862614621206924,0.8668566247895351
+banana_bread,high_protein,hybrid without cuisine term,44.84774904328324,0.7862614621206924,0.8668566247895351
+banana_bread,high_protein,"hybrid, flavor + usage only",44.84774904328324,0.7862614621206924,0.8668566247895351
+banana_bread,balanced,expert,40.51462610418598,0.7862614621206924,0.7659548633596684
+banana_bread,balanced,hybrid,40.51462610418598,0.7862614621206924,0.7659548633596684
+banana_bread,balanced,hybrid without cuisine term,40.430682521368155,0.7777777777777778,0.7833060808185468
+banana_bread,balanced,"hybrid, flavor + usage only",40.430682521368155,0.7777777777777778,0.7833060808185468
+chicken_fried_rice,low_calorie,expert,24.546674681356116,1.0,1.0
+chicken_fried_rice,low_calorie,hybrid,24.546674681356116,1.0,1.0
+chicken_fried_rice,low_calorie,hybrid without cuisine term,24.546674681356116,1.0,1.0
+chicken_fried_rice,low_calorie,"hybrid, flavor + usage only",24.546674681356116,1.0,1.0
+chicken_fried_rice,low_fat,expert,49.81856139639069,1.0,1.0
+chicken_fried_rice,low_fat,hybrid,49.81856139639069,1.0,1.0
+chicken_fried_rice,low_fat,hybrid without cuisine term,49.81856139639069,1.0,1.0
+chicken_fried_rice,low_fat,"hybrid, flavor + usage only",49.81856139639069,1.0,1.0
+chicken_fried_rice,low_sat_fat,expert,52.00744222483353,1.0,1.0
+chicken_fried_rice,low_sat_fat,hybrid,52.00744222483353,1.0,1.0
+chicken_fried_rice,low_sat_fat,hybrid without cuisine term,52.00744222483353,1.0,1.0
+chicken_fried_rice,low_sat_fat,"hybrid, flavor + usage only",52.00744222483353,1.0,1.0
+chicken_fried_rice,low_sugar,expert,0.637500000000002,1.0,1.0
+chicken_fried_rice,low_sugar,hybrid,0.637500000000002,1.0,1.0
+chicken_fried_rice,low_sugar,hybrid without cuisine term,0.637500000000002,1.0,1.0
+chicken_fried_rice,low_sugar,"hybrid, flavor + usage only",0.637500000000002,1.0,1.0
+chicken_fried_rice,low_sodium,expert,43.98514940094545,1.0,1.0
+chicken_fried_rice,low_sodium,hybrid,43.98514940094545,1.0,1.0
+chicken_fried_rice,low_sodium,hybrid without cuisine term,43.98514940094545,1.0,1.0
+chicken_fried_rice,low_sodium,"hybrid, flavor + usage only",43.98514940094545,1.0,1.0
+chicken_fried_rice,high_protein,expert,4.005220843461634,1.0,1.0
+chicken_fried_rice,high_protein,hybrid,4.005220843461634,1.0,1.0
+chicken_fried_rice,high_protein,hybrid without cuisine term,5.4099457404107465,0.9764557494219045,0.9688890737428774
+chicken_fried_rice,high_protein,"hybrid, flavor + usage only",5.4099457404107465,0.9764557494219045,0.9688890737428774
+chicken_fried_rice,balanced,expert,27.81140096145764,1.0,1.0
+chicken_fried_rice,balanced,hybrid,27.81140096145764,1.0,1.0
+chicken_fried_rice,balanced,hybrid without cuisine term,27.81140096145764,1.0,1.0
+chicken_fried_rice,balanced,"hybrid, flavor + usage only",27.81140096145764,1.0,1.0
+creamy_tomato_soup,low_calorie,expert,56.352994108514544,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,low_calorie,hybrid,56.352994108514544,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,low_calorie,hybrid without cuisine term,56.352994108514544,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,low_calorie,"hybrid, flavor + usage only",56.352994108514544,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,low_fat,expert,85.80816050253127,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,low_fat,hybrid,85.80816050253127,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,low_fat,hybrid without cuisine term,85.80816050253127,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,low_fat,"hybrid, flavor + usage only",85.80816050253127,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,low_sat_fat,expert,94.9499181716283,0.8308540744503301,0.6737506883259912
+creamy_tomato_soup,low_sat_fat,hybrid,94.9499181716283,0.8308540744503301,0.6737506883259912
+creamy_tomato_soup,low_sat_fat,hybrid without cuisine term,94.9499181716283,0.8308540744503301,0.6737506883259912
+creamy_tomato_soup,low_sat_fat,"hybrid, flavor + usage only",94.9499181716283,0.8308540744503301,0.6737506883259912
+creamy_tomato_soup,low_sugar,expert,25.526291431037464,1.0,1.0
+creamy_tomato_soup,low_sugar,hybrid,25.526291431037464,1.0,1.0
+creamy_tomato_soup,low_sugar,hybrid without cuisine term,25.526291431037464,1.0,1.0
+creamy_tomato_soup,low_sugar,"hybrid, flavor + usage only",25.526291431037464,1.0,1.0
+creamy_tomato_soup,low_sodium,expert,50.12848308025944,1.0,1.0
+creamy_tomato_soup,low_sodium,hybrid,50.12848308025944,1.0,1.0
+creamy_tomato_soup,low_sodium,hybrid without cuisine term,50.12848308025944,1.0,1.0
+creamy_tomato_soup,low_sodium,"hybrid, flavor + usage only",50.12848308025944,1.0,1.0
+creamy_tomato_soup,high_protein,expert,61.324103622523225,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,high_protein,hybrid,61.324103622523225,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,high_protein,hybrid without cuisine term,61.324103622523225,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,high_protein,"hybrid, flavor + usage only",61.324103622523225,0.9098033524417677,0.8722466960352424
+creamy_tomato_soup,balanced,expert,47.88437280303257,0.8308540744503301,0.6737506883259912
+creamy_tomato_soup,balanced,hybrid,47.88437280303257,0.8308540744503301,0.6737506883259912
+creamy_tomato_soup,balanced,hybrid without cuisine term,47.88437280303257,0.8308540744503301,0.6737506883259912
+creamy_tomato_soup,balanced,"hybrid, flavor + usage only",47.88437280303257,0.8308540744503301,0.6737506883259912
+cheeseburgers,low_calorie,expert,37.234096791774284,0.8674996143760604,0.7529745488929162
+cheeseburgers,low_calorie,hybrid,34.95002899526861,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_calorie,hybrid without cuisine term,34.95002899526861,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_calorie,"hybrid, flavor + usage only",34.95002899526861,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_fat,expert,65.01203562263204,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_fat,hybrid,65.01203562263204,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_fat,hybrid without cuisine term,65.01203562263204,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_fat,"hybrid, flavor + usage only",65.01203562263204,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_sat_fat,expert,60.76978336062312,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_sat_fat,hybrid,60.76978336062312,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_sat_fat,hybrid without cuisine term,60.76978336062312,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_sat_fat,"hybrid, flavor + usage only",60.76978336062312,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_sugar,expert,16.575574768563573,1.0,1.0
+cheeseburgers,low_sugar,hybrid,16.575574768563573,1.0,1.0
+cheeseburgers,low_sugar,hybrid without cuisine term,16.575574768563573,1.0,1.0
+cheeseburgers,low_sugar,"hybrid, flavor + usage only",16.575574768563573,1.0,1.0
+cheeseburgers,low_sodium,expert,29.05212118719598,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_sodium,hybrid,29.05212118719598,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_sodium,hybrid without cuisine term,29.05212118719598,0.9401511645842974,0.8847214561500274
+cheeseburgers,low_sodium,"hybrid, flavor + usage only",29.05212118719598,0.9401511645842974,0.8847214561500274
+cheeseburgers,high_protein,expert,24.711252328842157,0.8674996143760604,0.7529745488929162
+cheeseburgers,high_protein,hybrid,22.3091636347678,0.9401511645842974,0.8847214561500274
+cheeseburgers,high_protein,hybrid without cuisine term,22.3091636347678,0.9401511645842974,0.8847214561500274
+cheeseburgers,high_protein,"hybrid, flavor + usage only",22.3091636347678,0.9401511645842974,0.8847214561500274
+cheeseburgers,balanced,expert,33.34181917594052,0.927348449791763,0.8462952748667034
+cheeseburgers,balanced,hybrid,28.434361595062192,1.0,1.0
+cheeseburgers,balanced,hybrid without cuisine term,28.434361595062192,1.0,1.0
+cheeseburgers,balanced,"hybrid, flavor + usage only",28.434361595062192,1.0,1.0
+fudgy_brownies,low_calorie,expert,39.39371093749999,0.9563083619244307,0.9448670192952395
+fudgy_brownies,low_calorie,hybrid,39.39371093749999,0.9563083619244307,0.9448670192952395
+fudgy_brownies,low_calorie,hybrid without cuisine term,39.157734375,0.9480696845541455,0.9608358787156374
+fudgy_brownies,low_calorie,"hybrid, flavor + usage only",39.39371093749999,0.9563083619244307,0.9448670192952395
+fudgy_brownies,low_fat,expert,43.43593550397685,0.9480696845541455,0.9608358787156374
+fudgy_brownies,low_fat,hybrid,43.357088328826684,0.9593395734097243,0.9469343663860538
+fudgy_brownies,low_fat,hybrid without cuisine term,43.43593550397685,0.9480696845541455,0.9608358787156374
+fudgy_brownies,low_fat,"hybrid, flavor + usage only",43.43593550397685,0.9480696845541455,0.9608358787156374
+fudgy_brownies,low_sat_fat,expert,43.706715035896394,0.9480696845541455,0.9608358787156374
+fudgy_brownies,low_sat_fat,hybrid,43.63536619396737,0.9593395734097243,0.9469343663860538
+fudgy_brownies,low_sat_fat,hybrid without cuisine term,43.706715035896394,0.9480696845541455,0.9608358787156374
+fudgy_brownies,low_sat_fat,"hybrid, flavor + usage only",43.706715035896394,0.9480696845541455,0.9608358787156374
+fudgy_brownies,low_sugar,expert,91.12782928401683,1.0,1.0
+fudgy_brownies,low_sugar,hybrid,91.12782928401683,1.0,1.0
+fudgy_brownies,low_sugar,hybrid without cuisine term,91.12782928401683,1.0,1.0
+fudgy_brownies,low_sugar,"hybrid, flavor + usage only",91.12782928401683,1.0,1.0
+fudgy_brownies,low_sodium,expert,27.138315217391302,1.0,1.0
+fudgy_brownies,low_sodium,hybrid,27.138315217391302,1.0,1.0
+fudgy_brownies,low_sodium,hybrid without cuisine term,27.138315217391302,1.0,1.0
+fudgy_brownies,low_sodium,"hybrid, flavor + usage only",27.138315217391302,1.0,1.0
+fudgy_brownies,high_protein,expert,19.5158671875,0.7860164551480631,0.8660827364544864
+fudgy_brownies,high_protein,hybrid,19.5158671875,0.7860164551480631,0.8660827364544864
+fudgy_brownies,high_protein,hybrid without cuisine term,19.5158671875,0.7860164551480631,0.8660827364544864
+fudgy_brownies,high_protein,"hybrid, flavor + usage only",19.5158671875,0.7860164551480631,0.8660827364544864
+fudgy_brownies,balanced,expert,38.270815195044264,0.884268512041571,0.8660827364544864
+fudgy_brownies,balanced,hybrid,38.270815195044264,0.884268512041571,0.8660827364544864
+fudgy_brownies,balanced,hybrid without cuisine term,38.09759463811388,0.875,0.8843328615063697
+fudgy_brownies,balanced,"hybrid, flavor + usage only",38.09759463811388,0.875,0.8843328615063697
+caesar_salad,low_calorie,expert,28.06056168716693,0.9400321974778643,1.0112166774282816
+caesar_salad,low_calorie,hybrid,28.06056168716693,0.9400321974778643,1.0112166774282816
+caesar_salad,low_calorie,hybrid without cuisine term,28.06056168716693,0.9400321974778643,1.0112166774282816
+caesar_salad,low_calorie,"hybrid, flavor + usage only",28.06056168716693,0.9400321974778643,1.0112166774282816
+caesar_salad,low_fat,expert,36.2399873336244,0.9400321974778643,1.0112166774282816
+caesar_salad,low_fat,hybrid,36.2399873336244,0.9400321974778643,1.0112166774282816
+caesar_salad,low_fat,hybrid without cuisine term,36.2399873336244,0.9400321974778643,1.0112166774282816
+caesar_salad,low_fat,"hybrid, flavor + usage only",36.2399873336244,0.9400321974778643,1.0112166774282816
+caesar_salad,low_sat_fat,expert,33.267292999931676,0.9400321974778643,1.0112166774282816
+caesar_salad,low_sat_fat,hybrid,33.267292999931676,0.9400321974778643,1.0112166774282816
+caesar_salad,low_sat_fat,hybrid without cuisine term,33.267292999931676,0.9400321974778643,1.0112166774282816
+caesar_salad,low_sat_fat,"hybrid, flavor + usage only",33.267292999931676,0.9400321974778643,1.0112166774282816
+caesar_salad,low_sugar,expert,4.200000000000004,1.0,1.0
+caesar_salad,low_sugar,hybrid,4.200000000000004,1.0,1.0
+caesar_salad,low_sugar,hybrid without cuisine term,4.200000000000004,1.0,1.0
+caesar_salad,low_sugar,"hybrid, flavor + usage only",4.200000000000004,1.0,1.0
+caesar_salad,low_sodium,expert,29.0163327581187,1.0899740631428316,1.0112166774282816
+caesar_salad,low_sodium,hybrid,29.0163327581187,1.0899740631428316,1.0112166774282816
+caesar_salad,low_sodium,hybrid without cuisine term,29.0163327581187,1.0899740631428316,1.0112166774282816
+caesar_salad,low_sodium,"hybrid, flavor + usage only",29.0163327581187,1.0899740631428316,1.0112166774282816
+caesar_salad,high_protein,expert,3.880966473390765,0.8800476254360075,1.0
+caesar_salad,high_protein,hybrid,3.880966473390765,0.8800476254360075,1.0
+caesar_salad,high_protein,hybrid without cuisine term,3.880966473390765,0.8800476254360075,1.0
+caesar_salad,high_protein,"hybrid, flavor + usage only",3.880966473390765,0.8800476254360075,1.0
+caesar_salad,balanced,expert,21.501601468095572,1.0899740631428316,1.0112166774282816
+caesar_salad,balanced,hybrid,21.501601468095572,1.0899740631428316,1.0112166774282816
+caesar_salad,balanced,hybrid without cuisine term,21.501601468095572,1.0899740631428316,1.0112166774282816
+caesar_salad,balanced,"hybrid, flavor + usage only",21.501601468095572,1.0899740631428316,1.0112166774282816
+gajar_halwa,low_calorie,expert,44.58394389698825,1.0,1.0
+gajar_halwa,low_calorie,hybrid,44.58394389698825,1.0,1.0
+gajar_halwa,low_calorie,hybrid without cuisine term,44.58394389698825,1.0,1.0
+gajar_halwa,low_calorie,"hybrid, flavor + usage only",44.58394389698825,1.0,1.0
+gajar_halwa,low_fat,expert,51.10154930269937,1.0,1.0
+gajar_halwa,low_fat,hybrid,51.10154930269937,1.0,1.0
+gajar_halwa,low_fat,hybrid without cuisine term,51.10154930269937,1.0,1.0
+gajar_halwa,low_fat,"hybrid, flavor + usage only",51.10154930269937,1.0,1.0
+gajar_halwa,low_sat_fat,expert,50.65798945045608,1.0,1.0
+gajar_halwa,low_sat_fat,hybrid,50.65798945045608,1.0,1.0
+gajar_halwa,low_sat_fat,hybrid without cuisine term,50.65798945045608,1.0,1.0
+gajar_halwa,low_sat_fat,"hybrid, flavor + usage only",50.65798945045608,1.0,1.0
+gajar_halwa,low_sugar,expert,62.549100353262155,1.0412640901771337,1.0368188512518408
+gajar_halwa,low_sugar,hybrid,62.549100353262155,1.0412640901771337,1.0368188512518408
+gajar_halwa,low_sugar,hybrid without cuisine term,62.549100353262155,1.0412640901771337,1.0368188512518408
+gajar_halwa,low_sugar,"hybrid, flavor + usage only",62.549100353262155,1.0412640901771337,1.0368188512518408
+gajar_halwa,low_sodium,expert,0.0,1.0,1.0
+gajar_halwa,low_sodium,hybrid,0.5855072463768041,1.0,1.0
+gajar_halwa,low_sodium,hybrid without cuisine term,0.5855072463768041,1.0,1.0
+gajar_halwa,low_sodium,"hybrid, flavor + usage only",0.5855072463768041,1.0,1.0
+gajar_halwa,high_protein,expert,11.55836732739484,1.0,1.0
+gajar_halwa,high_protein,hybrid,11.55836732739484,1.0,1.0
+gajar_halwa,high_protein,hybrid without cuisine term,11.55836732739484,1.0,1.0
+gajar_halwa,high_protein,"hybrid, flavor + usage only",11.55836732739484,1.0,1.0
+gajar_halwa,balanced,expert,32.54251850237677,1.0,1.0
+gajar_halwa,balanced,hybrid,32.54251850237677,1.0,1.0
+gajar_halwa,balanced,hybrid without cuisine term,32.54251850237677,1.0,1.0
+gajar_halwa,balanced,"hybrid, flavor + usage only",32.54251850237677,1.0,1.0

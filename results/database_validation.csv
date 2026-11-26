@@ -1,0 +1,4 @@
+signal,rules,spearman_rho,p_value
+FlavorDB flavor similarity,84,0.5228121014863083,3.367521605125141e-07
+CulinaryDB usage similarity,84,0.47858729671923445,4.130073669874272e-06
+Ahn et al. compounds vs FlavorDB molecules (ingredient pairs),1711,-0.04,
